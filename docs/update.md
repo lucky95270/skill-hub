@@ -39,7 +39,7 @@ node tools/install.mjs list
 
 ```sh
 node ~/.dsh/mobile-skillpack/update.mjs status
-node ~/.dsh/mobile-skillpack/update.mjs source https://raw.githubusercontent.com/lucky95270/dsh-go-phone-skills/main/feed/latest.json
+node ~/.dsh/mobile-skillpack/update.mjs source https://github.com/lucky95270/dsh-go-phone-skills/releases/latest/download/latest.json
 ```
 
 ## 发布新版本（维护者）

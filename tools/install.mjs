@@ -13,7 +13,7 @@ import path from 'node:path'
 import crypto from 'node:crypto'
 import { spawnSync } from 'node:child_process'
 
-const DEFAULT_SOURCE = 'https://raw.githubusercontent.com/lucky95270/dsh-go-phone-skills/main/feed/latest.json'
+const DEFAULT_SOURCE = 'https://github.com/lucky95270/dsh-go-phone-skills/releases/latest/download/latest.json'
 const HOME = process.env.HOME || os.homedir()
 const args = process.argv.slice(2)
 const cmd = args[0] || 'install'
