@@ -1,0 +1,31 @@
+{
+  "version": "1.1.0",
+  "updatedAt": "2026-12-12T06:22:05.810Z",
+  "skills": [
+    {
+      "name": "mobile-12306",
+      "category": "phone/rail12306",
+      "path": "skills/phone/rail12306/mobile-12306"
+    },
+    {
+      "name": "mobile-apps",
+      "category": "phone/apps",
+      "path": "skills/phone/apps/mobile-apps"
+    },
+    {
+      "name": "mobile-control",
+      "category": "phone/control",
+      "path": "skills/phone/control/mobile-control"
+    },
+    {
+      "name": "mobile-douyin",
+      "category": "phone/douyin",
+      "path": "skills/phone/douyin/mobile-douyin"
+    },
+    {
+      "name": "mobile-wechat",
+      "category": "phone/wechat",
+      "path": "skills/phone/wechat/mobile-wechat"
+    }
+  ]
+}
