@@ -1,3 +1,16 @@
+<p align="center">
+  <a href="../../README.md"><img src="../../docs/images/flags/cn.png" height="30" alt="简体中文"></a> 简体中文 &nbsp;·&nbsp;
+  <a href="README.en.md"><img src="../../docs/images/flags/us.png" height="30" alt="English"></a> English &nbsp;·&nbsp;
+  <a href="README.ru.md"><img src="../../docs/images/flags/ru.png" height="30" alt="Русский"></a> Русский &nbsp;·&nbsp;
+  <a href="README.vi.md"><img src="../../docs/images/flags/vn.png" height="30" alt="Tiếng Việt"></a> Tiếng Việt &nbsp;·&nbsp;
+  <a href="README.es.md"><img src="../../docs/images/flags/es.png" height="30" alt="Español"></a> Español &nbsp;·&nbsp;
+  <a href="README.pt.md"><img src="../../docs/images/flags/pt.png" height="30" alt="Português"></a> <b>Português</b> &nbsp;·&nbsp;
+  <a href="README.fr.md"><img src="../../docs/images/flags/fr.png" height="30" alt="Français"></a> Français &nbsp;·&nbsp;
+  <a href="README.de.md"><img src="../../docs/images/flags/de.png" height="30" alt="Deutsch"></a> Deutsch &nbsp;·&nbsp;
+  <a href="README.ja.md"><img src="../../docs/images/flags/jp.png" height="30" alt="日本語"></a> 日本語 &nbsp;·&nbsp;
+  <a href="README.ko.md"><img src="../../docs/images/flags/kr.png" height="30" alt="한국어"></a> 한국어
+</p>
+
 <div align="center">
 
 # Skill Hub
@@ -6,9 +19,9 @@
 
 **Manuais de operação para agentes de IA · um skill = uma operação · 10 idiomas**
 
-[🇨🇳 中文](README.md) · [🇺🇸 English](README.en.md) · [🇷🇺 Русский](README.ru.md) · [🇻🇳 Tiếng Việt](README.vi.md) · [🇪🇸 Español](README.es.md) · [🇵🇹 Português](README.pt.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md)
+[🇨🇳 中文](../../README.md) · [🇺🇸 English](README.en.md) · [🇷🇺 Русский](README.ru.md) · [🇻🇳 Tiếng Việt](README.vi.md) · [🇪🇸 Español](README.es.md) · [🇵🇹 Português](README.pt.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f.svg)](../../LICENSE)
 [![Skills](https://img.shields.io/badge/skills-15-3D6FD6.svg)](#skill-catalog)
 [![Languages](https://img.shields.io/badge/languages-10-orange.svg)](#languages)
 [![Platforms](https://img.shields.io/badge/platforms-Android%20·%20Web%20·%20Desktop-6f42c1.svg)](#platforms)
@@ -18,13 +31,13 @@
 
 ---
 
-> ⭐ **Dê uma estrela antes de usar** — o projeto exige passar na verificação de estrela (`node tools/star-check.mjs --baseline` → estrela → `--gate`). Implantação em um clique: [deploy/](deploy/README.md).
+> ⭐ **Dê uma estrela antes de usar** — o projeto exige passar na verificação de estrela (`node tools/star-check.mjs --baseline` → estrela → `--gate`). Implantação em um clique: [deploy/](../../deploy/README.md).
 
 ## Quatro apresentações
 
 | Idioma | Apresentação |
 |---|---|
-| [![中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3-中文-red)](README.md) | **Skill Hub 是给 AI 用的软件操作手册集合**：它把手机、网页和电脑上的真实界面、按钮位置和成功标准写成可执行技能。你说一句话，AI 选择技能、拆解步骤、动手执行、在屏幕上验收，并如实汇报。手机端已上线；网页和电脑在路上。 |
+| [![中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3-中文-red)](../../README.md) | **Skill Hub 是给 AI 用的软件操作手册集合**：它把手机、网页和电脑上的真实界面、按钮位置和成功标准写成可执行技能。你说一句话，AI 选择技能、拆解步骤、动手执行、在屏幕上验收，并如实汇报。手机端已上线；网页和电脑在路上。 |
 | [![English](https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%B8-English-blue)](README.en.md) | **Skill Hub is a library of operating manuals for AI agents.** Real screens, element names, step order and success checks let an agent take one sentence and finish the job: choose a skill, plan, act, verify on screen, report honestly. Android is shipped; Web and Desktop are next. |
 | [![Русский](https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA-Русский-9cf)](README.ru.md) | **Skill Hub — библиотека инструкций по работе с программами для ИИ-агентов.** Реальные экраны, имена элементов, порядок шагов и критерии успеха позволяют агенту по одной фразе выполнить задачу: выбрать навык, составить план, действовать, проверить на экране и честно отчитаться. |
 | [![Tiếng Việt](https://img.shields.io/badge/%F0%9F%87%BB%F0%9F%87%B3-Tiếng%20Việt-yellow)](README.vi.md) | **Skill Hub là thư viện sổ tay thao tác phần mềm dành cho AI agent.** Màn hình thật, tên phần tử, thứ tự bước và tiêu chí thành công giúp agent chỉ với một câu nói có thể chọn kỹ năng, lập kế hoạch, thao tác, kiểm tra trên màn hình và báo cáo trung thực. |
@@ -35,10 +48,10 @@ Escolhidos por população, peso econômico e atividade na internet; crescendo c
 
 | Idioma | README | Docs |
 |---|---|---|
-| 🇨🇳 Chinese | [README.md](README.md) | [docs/zh](docs/zh/README.md) |
-| 🇺🇸 English | [README.en.md](README.en.md) | [docs/en](docs/en/README.md) |
-| 🇷🇺 Russian | [README.ru.md](README.ru.md) | [docs/ru](docs/ru/README.md) |
-| 🇻🇳 Vietnamese | [README.vi.md](README.vi.md) | [docs/vi](docs/vi/README.md) |
+| 🇨🇳 Chinese | [README.md](../../README.md) | [docs/zh](../../docs/zh/README.md) |
+| 🇺🇸 English | [README.en.md](README.en.md) | [docs/en](../../docs/en/README.md) |
+| 🇷🇺 Russian | [README.ru.md](README.ru.md) | [docs/ru](../../docs/ru/README.md) |
+| 🇻🇳 Vietnamese | [README.vi.md](README.vi.md) | [docs/vi](../../docs/vi/README.md) |
 | 🇪🇸 Spanish | [README.es.md](README.es.md) | — |
 | 🇵🇹 Portuguese | [README.pt.md](README.pt.md) | — |
 | 🇫🇷 French | [README.fr.md](README.fr.md) | — |
@@ -73,21 +86,21 @@ O Skill Hub está a uma frase de resolver isso:
 
 | Skill | Em uma frase | Verificar por |
 |---|---|---|
-| [`mobile-goal`](skills/mobile/goal/mobile-goal/SKILL.md) ⭐ | Orquestrar um objetivo em uma frase: rotear → planejar → agir → verificar → relatar | O plano é verificável, o resultado tem evidência na tela |
-| [`mobile-control`](skills/mobile/control/mobile-control/SKILL.md) | O loop central de toda tarefa no celular: ler, localizar, agir, verificar, recuperar | A tela corresponde ao mapa esperado |
-| [`mobile-start`](skills/mobile/start/mobile-start/SKILL.md) | Trilha para iniciantes em 7 níveis, de ler uma tela a concluir uma tarefa | Passar no teste de cada nível |
-| [`mobile-wechat`](skills/mobile/wechat/mobile-wechat/SKILL.md) | Conferir identidade, enviar texto/emoji/fotos, não lidas, grupos, busca | Surge um novo balão, o campo fica vazio |
-| [`mobile-douyin`](skills/mobile/douyin/mobile-douyin/SKILL.md) | Ler estatísticas de vídeo, buscar, curtir/salvar, limites de comentários | O estado da interface corresponde à ação |
-| [`mobile-12306`](skills/mobile/rail12306/mobile-12306/SKILL.md) | Buscar trens, ler preços/assentos, comprar até o pagamento | Os resultados correspondem à consulta |
-| [`mobile-apps`](skills/mobile/apps/mobile-apps/SKILL.md) | Alipay (somente leitura), Amap, Configurações, câmera, intents do sistema | A mudança aparece no app de destino |
-| [`mobile-transfer`](skills/mobile/transfer/mobile-transfer/SKILL.md) 🆕 | Mover conteúdo entre apps: área de transferência, folha de compartilhamento, encaminhar | O conteúdo no destino é igual ao da origem |
-| [`mobile-search`](skills/mobile/search/mobile-search/SKILL.md) 🆕 | Busca global e dentro de apps, verificar e resumir | Os resultados são verificáveis e explicados |
-| [`mobile-note`](skills/mobile/note/mobile-note/SKILL.md) 🆕 | Notas, tarefas, lembretes de calendário, alarmes, preparação da área de transferência | O item existe, o horário está correto |
-| [`mobile-notify`](skills/mobile/notify/mobile-notify/SKILL.md) 🆕 | Ler notificações, triar o que importa, limpar o ruído | O importante aparece, a limpeza é previsível |
-| [`mobile-file`](skills/mobile/file/mobile-file/SKILL.md) 🆕 | Downloads, compartilhar arquivos, escolher na galeria, inspecionar o armazenamento | O arquivo corresponde, o envio funciona |
-| [`mobile-delivery`](skills/mobile/delivery/mobile-delivery/SKILL.md) 🆕 | **Pedir comida em uma frase**: descobrir plataformas → comparar o mesmo item → filtrar por nota e avaliações ruins → pedir até o pagamento | Tabela comparativa + filtro de avaliações + parada antes do pagamento |
-| [`mobile-checkin`](skills/mobile/checkin/mobile-checkin/SKILL.md) 🆕 | **Registro de ponto em uma frase**: detectar o app de ponto → verificar localização/rede → registrar → comprovar no histórico | Tela de sucesso + histórico |
-| [`mobile-alarm`](skills/mobile/alarm/mobile-alarm/SKILL.md) 🆕 | **Alarme em uma frase**: converter o horário → intent primeiro → verificar no Relógio | Hora, repetição e interruptor corretos |
+| [`mobile-goal`](../../skills/mobile/goal/mobile-goal/SKILL.md) ⭐ | Orquestrar um objetivo em uma frase: rotear → planejar → agir → verificar → relatar | O plano é verificável, o resultado tem evidência na tela |
+| [`mobile-control`](../../skills/mobile/control/mobile-control/SKILL.md) | O loop central de toda tarefa no celular: ler, localizar, agir, verificar, recuperar | A tela corresponde ao mapa esperado |
+| [`mobile-start`](../../skills/mobile/start/mobile-start/SKILL.md) | Trilha para iniciantes em 7 níveis, de ler uma tela a concluir uma tarefa | Passar no teste de cada nível |
+| [`mobile-wechat`](../../skills/mobile/wechat/mobile-wechat/SKILL.md) | Conferir identidade, enviar texto/emoji/fotos, não lidas, grupos, busca | Surge um novo balão, o campo fica vazio |
+| [`mobile-douyin`](../../skills/mobile/douyin/mobile-douyin/SKILL.md) | Ler estatísticas de vídeo, buscar, curtir/salvar, limites de comentários | O estado da interface corresponde à ação |
+| [`mobile-12306`](../../skills/mobile/rail12306/mobile-12306/SKILL.md) | Buscar trens, ler preços/assentos, comprar até o pagamento | Os resultados correspondem à consulta |
+| [`mobile-apps`](../../skills/mobile/apps/mobile-apps/SKILL.md) | Alipay (somente leitura), Amap, Configurações, câmera, intents do sistema | A mudança aparece no app de destino |
+| [`mobile-transfer`](../../skills/mobile/transfer/mobile-transfer/SKILL.md) 🆕 | Mover conteúdo entre apps: área de transferência, folha de compartilhamento, encaminhar | O conteúdo no destino é igual ao da origem |
+| [`mobile-search`](../../skills/mobile/search/mobile-search/SKILL.md) 🆕 | Busca global e dentro de apps, verificar e resumir | Os resultados são verificáveis e explicados |
+| [`mobile-note`](../../skills/mobile/note/mobile-note/SKILL.md) 🆕 | Notas, tarefas, lembretes de calendário, alarmes, preparação da área de transferência | O item existe, o horário está correto |
+| [`mobile-notify`](../../skills/mobile/notify/mobile-notify/SKILL.md) 🆕 | Ler notificações, triar o que importa, limpar o ruído | O importante aparece, a limpeza é previsível |
+| [`mobile-file`](../../skills/mobile/file/mobile-file/SKILL.md) 🆕 | Downloads, compartilhar arquivos, escolher na galeria, inspecionar o armazenamento | O arquivo corresponde, o envio funciona |
+| [`mobile-delivery`](../../skills/mobile/delivery/mobile-delivery/SKILL.md) 🆕 | **Pedir comida em uma frase**: descobrir plataformas → comparar o mesmo item → filtrar por nota e avaliações ruins → pedir até o pagamento | Tabela comparativa + filtro de avaliações + parada antes do pagamento |
+| [`mobile-checkin`](../../skills/mobile/checkin/mobile-checkin/SKILL.md) 🆕 | **Registro de ponto em uma frase**: detectar o app de ponto → verificar localização/rede → registrar → comprovar no histórico | Tela de sucesso + histórico |
+| [`mobile-alarm`](../../skills/mobile/alarm/mobile-alarm/SKILL.md) 🆕 | **Alarme em uma frase**: converter o horário → intent primeiro → verificar no Relógio | Hora, repetição e interruptor corretos |
 
 ## Uma frase, tarefa feita
 
@@ -201,7 +214,7 @@ skill-hub/
 
 ## Contribuindo
 
-1. Leia o [guia de autoria](docs/en/README.md#authoring-a-skill).
+1. Leia o [guia de autoria](../../docs/en/README.md#authoring-a-skill).
 2. Crie `skills/<plataforma>/<app>/<plataforma>-<app>-<ação>/SKILL.md`.
 3. Adicione `i18n/en.md` e `i18n/ru.md` (opcionalmente `vi.md`).
 4. `node tools/validate.mjs` precisa passar.
@@ -211,19 +224,19 @@ skill-hub/
 
 | Idioma | Guia |
 |---|---|
-| 🇨🇳 中文 | [deploy/zh.md](deploy/zh.md) |
-| 🇺🇸 English | [deploy/en.md](deploy/en.md) |
-| 🇷🇺 Русский | [deploy/ru.md](deploy/ru.md) |
-| 🇻🇳 Tiếng Việt | [deploy/vi.md](deploy/vi.md) |
-| 🇪🇸 Español | [deploy/es.md](deploy/es.md) |
-| 🇵🇹 Português | [deploy/pt.md](deploy/pt.md) |
-| 🇫🇷 Français | [deploy/fr.md](deploy/fr.md) |
-| 🇩🇪 Deutsch | [deploy/de.md](deploy/de.md) |
-| 🇯🇵 日本語 | [deploy/ja.md](deploy/ja.md) |
-| 🇰🇷 한국어 | [deploy/ko.md](deploy/ko.md) |
+| 🇨🇳 中文 | [deploy/zh.md](../../deploy/zh.md) |
+| 🇺🇸 English | [deploy/en.md](../../deploy/en.md) |
+| 🇷🇺 Русский | [deploy/ru.md](../../deploy/ru.md) |
+| 🇻🇳 Tiếng Việt | [deploy/vi.md](../../deploy/vi.md) |
+| 🇪🇸 Español | [deploy/es.md](../../deploy/es.md) |
+| 🇵🇹 Português | [deploy/pt.md](../../deploy/pt.md) |
+| 🇫🇷 Français | [deploy/fr.md](../../deploy/fr.md) |
+| 🇩🇪 Deutsch | [deploy/de.md](../../deploy/de.md) |
+| 🇯🇵 日本語 | [deploy/ja.md](../../deploy/ja.md) |
+| 🇰🇷 한국어 | [deploy/ko.md](../../deploy/ko.md) |
 
 Copie o bloco no seu idioma, cole no cliente de IA e pressione Enter.
 
 ## Licença
 
-MIT © 2026 lucky95270 — veja [LICENSE](LICENSE).
+MIT © 2026 lucky95270 — veja [LICENSE](../../LICENSE).

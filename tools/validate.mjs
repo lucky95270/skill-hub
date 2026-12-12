@@ -111,7 +111,9 @@ walk(ROOT, (file) => {
   const rel = path.relative(ROOT, file)
   if (rel === path.join('tools', 'validate.mjs')) return
   const ext = path.extname(file).toLowerCase()
-  if (IMAGE_EXT.includes(ext)) errors.push(`仓库不应包含图片：${rel}`)
+  // 仅允许语言选择用的国旗图标（体积小、无隐私风险），其余图片仍禁止
+  const allowedImage = /^docs\/images\/flags\/[a-z]{2}\.png$/.test(rel)
+  if (IMAGE_EXT.includes(ext) && !allowedImage) errors.push(`仓库不应包含图片：${rel}`)
   if (['.md', '.json', '.mjs', '.yml', '.yaml', '.txt'].includes(ext)) {
     const text = fs.readFileSync(file, 'utf8')
     for (const [re, label] of FORBIDDEN) if (re.test(text)) errors.push(`${rel}: 发现${label}（${re}）`)
@@ -119,8 +121,10 @@ walk(ROOT, (file) => {
 })
 
 // 三语入口与平台目录
-for (const f of ['README.md', 'README.en.md', 'README.ru.md', 'README.vi.md',
-  'README.es.md', 'README.pt.md', 'README.fr.md', 'README.de.md', 'README.ja.md', 'README.ko.md',
+for (const f of ['README.md',
+  'readme/README.en.md', 'readme/README.ru.md', 'readme/README.vi.md',
+  'readme/README.es.md', 'readme/README.pt.md', 'readme/README.fr.md',
+  'readme/README.de.md', 'readme/README.ja.md', 'readme/README.ko.md',
   'docs/en/README.md', 'docs/zh/README.md', 'docs/ru/README.md', 'docs/vi/README.md',
   'deploy/README.md', 'deploy/zh.md', 'deploy/en.md', 'deploy/ru.md', 'deploy/vi.md',
   'deploy/es.md', 'deploy/pt.md', 'deploy/fr.md', 'deploy/de.md', 'deploy/ja.md', 'deploy/ko.md',

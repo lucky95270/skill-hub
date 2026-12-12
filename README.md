@@ -6,13 +6,24 @@
 
 **给 AI 的软件操作手册 · 一个技能 = 一个操作 · 中 · 英 · 俄 · 越 · 西 · 葡 · 法 · 德 · 日 · 韩 十种语言**
 
-[🇨🇳 中文](README.md) · [🇺🇸 English](README.en.md) · [🇷🇺 Русский](README.ru.md) · [🇻🇳 Tiếng Việt](README.vi.md) · [🇪🇸 Español](README.es.md) · [🇵🇹 Português](README.pt.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md)
+<p align="center">
+  <a href="README.md"><img src="docs/images/flags/cn.png" height="30" alt="简体中文"></a> <b>简体中文</b> &nbsp;·&nbsp;
+  <a href="readme/README.en.md"><img src="docs/images/flags/us.png" height="30" alt="English"></a> English &nbsp;·&nbsp;
+  <a href="readme/README.ru.md"><img src="docs/images/flags/ru.png" height="30" alt="Русский"></a> Русский &nbsp;·&nbsp;
+  <a href="readme/README.vi.md"><img src="docs/images/flags/vn.png" height="30" alt="Tiếng Việt"></a> Tiếng Việt &nbsp;·&nbsp;
+  <a href="readme/README.es.md"><img src="docs/images/flags/es.png" height="30" alt="Español"></a> Español &nbsp;·&nbsp;
+  <a href="readme/README.pt.md"><img src="docs/images/flags/pt.png" height="30" alt="Português"></a> Português &nbsp;·&nbsp;
+  <a href="readme/README.fr.md"><img src="docs/images/flags/fr.png" height="30" alt="Français"></a> Français &nbsp;·&nbsp;
+  <a href="readme/README.de.md"><img src="docs/images/flags/de.png" height="30" alt="Deutsch"></a> Deutsch &nbsp;·&nbsp;
+  <a href="readme/README.ja.md"><img src="docs/images/flags/jp.png" height="30" alt="日本語"></a> 日本語 &nbsp;·&nbsp;
+  <a href="readme/README.ko.md"><img src="docs/images/flags/kr.png" height="30" alt="한국어"></a> 한국어
+</p>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f.svg)](LICENSE)
 [![Skills](https://img.shields.io/badge/技能-15-3D6FD6.svg)](#技能目录)
 [![Languages](https://img.shields.io/badge/语言-10-orange.svg)](#十种语言)
 [![Platforms](https://img.shields.io/badge/平台-Android%20·%20Web%20·%20Desktop-6f42c1.svg)](#平台矩阵)
-[![Release](https://img.shields.io/badge/版本-v2.1.0-blue.svg)](https://github.com/lucky95270/skill-hub/releases)
+[![Release](https://img.shields.io/badge/版本-v2.2.0-blue.svg)](https://github.com/lucky95270/skill-hub/releases)
 [![Validate](https://github.com/lucky95270/skill-hub/actions/workflows/validate.yml/badge.svg)](https://github.com/lucky95270/skill-hub/actions/workflows/validate.yml)
 
 </div>
@@ -26,10 +37,10 @@
 
 | 语言 | 简介 |
 |---|---|
-| [![中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3-中文-red)](README.md) | **Skill Hub 是给 AI 用的「软件操作手册」集合**：把手机、网页、电脑上的真实界面、按钮位置、验证标准写成 AI 能照着执行的技能。你只需说一句话，AI 负责：选技能 → 拆步骤 → 动手 → 在屏幕上验收 → 如实汇报。手机端已上线微信、抖音、铁路12306、支付宝/高德与 6 个通用技能；网页与电脑在路上。 |
-| [![English](https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%B8-English-blue)](README.en.md) | **Skill Hub is a library of operating manuals for AI agents.** It describes real screens, element names, step order, and success checks, so an agent can take one sentence and actually finish the task: pick a skill, plan, act, verify on screen, report honestly. Android is shipped (WeChat, Douyin, China Railway 12306, Alipay/Amap + 6 general skills); Web and Desktop are next. |
-| [![Русский](https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA-Русский-9cf)](README.ru.md) | **Skill Hub — это библиотека инструкций по работе с программами для ИИ-агентов.** Реальные экраны, имена элементов, порядок шагов и критерии успеха позволяют агенту по одной фразе выполнить задачу: выбрать навык, составить план, действовать, проверить на экране и честно отчитаться. Android уже поддерживается; Web и Desktop — дальше. |
-| [![Tiếng Việt](https://img.shields.io/badge/%F0%9F%87%BB%F0%9F%87%B3-Tiếng%20Việt-yellow)](README.vi.md) | **Skill Hub là thư viện “sổ tay thao tác phần mềm” dành cho AI agent.** Màn hình thật, tên phần tử, thứ tự bước và tiêu chí thành công giúp agent chỉ với một câu nói có thể chọn kỹ năng, lập kế hoạch, thao tác, kiểm tra trên màn hình và báo cáo trung thực. Android đã có; Web và Desktop sẽ tiếp theo. |
+| [![中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3-中文-red)](README.md) | **Skill Hub 是给 AI 用的「软件操作手册」集合**：把手机、网页、电脑上的真实界面、按钮位置、验证标准写成 AI 能照着执行的技能。你只需说一句话，AI 负责：选技能 → 拆步骤 → 动手 → 在屏幕上验收 → 如实汇报。手机端已上线微信、抖音、铁路12306、支付宝/高德与 9 个通用技能（含外卖、打卡、闹钟）；网页与电脑在路上。 |
+| [![English](https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%B8-English-blue)](readme/README.en.md) | **Skill Hub is a library of operating manuals for AI agents.** It describes real screens, element names, step order, and success checks, so an agent can take one sentence and actually finish the task: pick a skill, plan, act, verify on screen, report honestly. Android is shipped (WeChat, Douyin, China Railway 12306, Alipay/Amap + 9 general skills incl. delivery, check-in and alarms); Web and Desktop are next. |
+| [![Русский](https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA-Русский-9cf)](readme/README.ru.md) | **Skill Hub — это библиотека инструкций по работе с программами для ИИ-агентов.** Реальные экраны, имена элементов, порядок шагов и критерии успеха позволяют агенту по одной фразе выполнить задачу: выбрать навык, составить план, действовать, проверить на экране и честно отчитаться. Android уже поддерживается (WeChat, Douyin, 12306, Alipay/Amap + 9 общих навыков); Web и Desktop — дальше. |
+| [![Tiếng Việt](https://img.shields.io/badge/%F0%9F%87%BB%F0%9F%87%B3-Tiếng%20Việt-yellow)](readme/README.vi.md) | **Skill Hub là thư viện “sổ tay thao tác phần mềm” dành cho AI agent.** Màn hình thật, tên phần tử, thứ tự bước và tiêu chí thành công giúp agent chỉ với một câu nói có thể chọn kỹ năng, lập kế hoạch, thao tác, kiểm tra trên màn hình và báo cáo trung thực. Android đã có (WeChat, Douyin, 12306, Alipay/Amap + 9 kỹ năng chung); Web và Desktop sẽ tiếp theo. |
 
 ## 🗣 十种语言
 
@@ -38,15 +49,15 @@
 | 语言 | README | 文档 |
 |---|---|---|
 | 🇨🇳 中文 | [README.md](README.md)（默认） | [docs/zh](docs/zh/README.md) |
-| 🇺🇸 English | [README.en.md](README.en.md) | [docs/en](docs/en/README.md) |
-| 🇷🇺 Русский | [README.ru.md](README.ru.md) | [docs/ru](docs/ru/README.md) |
-| 🇻🇳 Tiếng Việt | [README.vi.md](README.vi.md) | [docs/vi](docs/vi/README.md) |
-| 🇪🇸 Español | [README.es.md](README.es.md) | — |
-| 🇵🇹 Português | [README.pt.md](README.pt.md) | — |
-| 🇫🇷 Français | [README.fr.md](README.fr.md) | — |
-| 🇩🇪 Deutsch | [README.de.md](README.de.md) | — |
-| 🇯🇵 日本語 | [README.ja.md](README.ja.md) | — |
-| 🇰🇷 한국어 | [README.ko.md](README.ko.md) | — |
+| 🇺🇸 English | [README.en.md](readme/README.en.md) | [docs/en](docs/en/README.md) |
+| 🇷🇺 Русский | [README.ru.md](readme/README.ru.md) | [docs/ru](docs/ru/README.md) |
+| 🇻🇳 Tiếng Việt | [README.vi.md](readme/README.vi.md) | [docs/vi](docs/vi/README.md) |
+| 🇪🇸 Español | [README.es.md](readme/README.es.md) | — |
+| 🇵🇹 Português | [README.pt.md](readme/README.pt.md) | — |
+| 🇫🇷 Français | [README.fr.md](readme/README.fr.md) | — |
+| 🇩🇪 Deutsch | [README.de.md](readme/README.de.md) | — |
+| 🇯🇵 日本語 | [README.ja.md](readme/README.ja.md) | — |
+| 🇰🇷 한국어 | [README.ko.md](readme/README.ko.md) | — |
 
 > 欢迎贡献新语言：只需新增 `README.<lang>.md` 与技能的 `i18n/<lang>.md`。
 
