@@ -2,6 +2,8 @@
 name: mobile-control
 description: 手机精准操控总则与本机档案：读屏→定位→动作→验证→退出的完整闭环、run 多步计划模板、弹窗与异常恢复矩阵、敏感操作边界、系统 intent 快捷、以及扩展命令库的方法。适配 Android 14+ / dsh-go 1.8.x（示例）。
 whenToUse: 需要用 mcp__phone__* 在手机上操作任何 App（打开、点击、输入、滚动、读页面、多步流程）时先读本技能；微信/抖音/铁路12306/支付宝等再叠加各自的专用技能。
+source: 本项目原创整理（按应用真实界面结构编写）
+verified: 2026-12 在 Android 14+ 设备上实机核验关键页面
 ---
 
 # 手机精准操控（总则）
@@ -169,7 +171,7 @@ DSH_HOME=~/.dsh node ~/.dsh/skills/dsh-go-plugin/kit/bin/check.mjs ~/.dsh/dsh-go
 
 本仓库（dsh-go 手机操控技能包）发布在 GitHub，支持检查更新与自动下载：
 
-- 发布源：`https://github.com/lucky95270/dsh-go-phone-skills/releases/latest/download/latest.json`
+- 发布源：`https://github.com/lucky95270/app-skills/releases/latest/download/latest.json`
 - 命令行（仓库内）：`node tools/install.mjs check` / `node tools/install.mjs update`
 - 本机若装有 dsh-go「手机操控台」插件：打开「技能包」面板，可检查更新、立即更新、切换自动更新与更新源
 - 更新流程：读取清单 → 版本比较 → 下载 tar.gz → sha256 校验 → 覆盖 `~/.dsh/skills/mobile-*` → 技能目录自动重载

@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // 发布器：把 skills/ 下的技能打成发布包并生成 feed/latest.json
 //
-//   node tools/publish.mjs --version 1.2.0 --notes "本次更新内容"
-//   node tools/publish.mjs --check            # 校验 feed 与版本一致（CI 用）
+//   node tools/publish-skills.mjs --version 1.2.0 --notes "本次更新内容"
+//   node tools/publish-skills.mjs --check            # 校验 feed 与版本一致（CI 用）
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
@@ -12,8 +12,8 @@ import { spawnSync } from 'node:child_process'
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const FEED = path.join(ROOT, 'feed')
 const MANIFEST = path.join(ROOT, 'manifest.json')
-const REPO = 'lucky95270/dsh-go-phone-skills'
-const RAW = `https://raw.githubusercontent.com/${REPO}/main/feed`
+const REPO = 'lucky95270/app-skills'
+const RELEASE = `https://github.com/${REPO}/releases/latest/download`
 
 const args = process.argv.slice(2)
 const opt = (name, fallback) => {
@@ -62,13 +62,13 @@ function build () {
   if (skills.length === 0) throw new Error('skills/ 下没有技能')
   const version = opt('--version', readJson(MANIFEST, {}).version || '0.0.0')
   const notes = opt('--notes', '')
-  const stage = fs.mkdtempSync(path.join(os.tmpdir(), 'phone-skills-stage-'))
+  const stage = fs.mkdtempSync(path.join(os.tmpdir(), 'app-skills-stage-'))
   fs.mkdirSync(path.join(stage, 'skills'), { recursive: true })
   for (const skill of skills) fs.cpSync(skill.dir, path.join(stage, 'skills', skill.name), { recursive: true })
   fs.writeFileSync(path.join(stage, 'README.md'), fs.readFileSync(path.join(ROOT, 'README.md')))
 
   fs.mkdirSync(FEED, { recursive: true })
-  const archive = path.join(FEED, `phone-skills-${version}.tar.gz`)
+  const archive = path.join(FEED, `app-skills-${version}.tar.gz`)
   const r = spawnSync('tar', ['-czf', archive, '-C', stage, '.'], { encoding: 'utf8' })
   if (r.status !== 0) throw new Error('打包失败：' + String(r.stderr || '').slice(0, 120))
   fs.rmSync(stage, { recursive: true, force: true })
@@ -76,11 +76,11 @@ function build () {
   const sha256 = crypto.createHash('sha256').update(buf).digest('hex')
 
   const manifest = {
-    name: 'dsh-go-phone-skills',
+    name: 'app-skills',
     version,
     notes,
     updatedAt: new Date().toISOString(),
-    url: `${RAW}/phone-skills-${version}.tar.gz`,
+    url: `${RELEASE}/app-skills-${version}.tar.gz`,
     sha256,
     skills: skills.map((s) => s.name),
   }
@@ -104,13 +104,13 @@ function check () {
   if (!latest) errors.push('缺 feed/latest.json')
   if (manifest && latest && manifest.version !== latest.version) errors.push(`版本不一致：manifest ${manifest.version} / feed ${latest.version}`)
   if (latest) {
-    const archive = path.join(FEED, `phone-skills-${latest.version}.tar.gz`)
+    const archive = path.join(FEED, `app-skills-${latest.version}.tar.gz`)
     if (!fs.existsSync(archive)) errors.push(`缺发布包 ${path.basename(archive)}`)
     else {
       const sha = crypto.createHash('sha256').update(fs.readFileSync(archive)).digest('hex')
       if (latest.sha256 !== sha) errors.push('发布包 sha256 与 latest.json 不一致')
     }
-    if (!String(latest.url || '').includes(`/feed/phone-skills-${latest.version}.tar.gz`)) errors.push('latest.json 的 url 不是当前版本')
+    if (!String(latest.url || '').includes(`/app-skills-${latest.version}.tar.gz`)) errors.push('latest.json 的 url 不是当前版本')
   }
   if (errors.length) {
     console.error(errors.join('\n'))

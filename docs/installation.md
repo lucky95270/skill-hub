@@ -9,8 +9,8 @@
 ## 方式一：一键安装（推荐）
 
 ```sh
-git clone https://github.com/lucky95270/dsh-go-phone-skills.git
-cd dsh-go-phone-skills
+git clone https://github.com/lucky95270/app-skills.git
+cd app-skills
 node tools/install.mjs install
 ```
 
@@ -26,11 +26,12 @@ node tools/install.mjs install --dir /path/to/skills
 
 ```sh
 mkdir -p ~/.dsh/skills
-cp -r skills/phone/control/mobile-control ~/.dsh/skills/
-cp -r skills/phone/wechat/mobile-wechat ~/.dsh/skills/
-cp -r skills/phone/douyin/mobile-douyin ~/.dsh/skills/
-cp -r skills/phone/rail12306/mobile-12306 ~/.dsh/skills/
-cp -r skills/phone/apps/mobile-apps ~/.dsh/skills/
+cp -r skills/mobile/start/mobile-start ~/.dsh/skills/
+cp -r skills/mobile/control/mobile-control ~/.dsh/skills/
+cp -r skills/mobile/wechat/mobile-wechat ~/.dsh/skills/
+cp -r skills/mobile/douyin/mobile-douyin ~/.dsh/skills/
+cp -r skills/mobile/rail12306/mobile-12306 ~/.dsh/skills/
+cp -r skills/mobile/apps/mobile-apps ~/.dsh/skills/
 ```
 
 dsh-go 会扫描 `~/.dsh/skills/*/SKILL.md`，文件变化后技能目录自动刷新，通常无需重启。

@@ -1,36 +1,36 @@
 {
-  "version": "1.2.0",
-  "updatedAt": "2026-12-12T06:42:56.922Z",
+  "version": "1.3.0",
+  "updatedAt": "2026-12-12T06:49:25.462Z",
   "skills": [
     {
       "name": "mobile-12306",
-      "category": "phone/rail12306",
-      "path": "skills/phone/rail12306/mobile-12306"
+      "category": "mobile/rail12306",
+      "path": "skills/mobile/rail12306/mobile-12306"
     },
     {
       "name": "mobile-apps",
-      "category": "phone/apps",
-      "path": "skills/phone/apps/mobile-apps"
+      "category": "mobile/apps",
+      "path": "skills/mobile/apps/mobile-apps"
     },
     {
       "name": "mobile-control",
-      "category": "phone/control",
-      "path": "skills/phone/control/mobile-control"
+      "category": "mobile/control",
+      "path": "skills/mobile/control/mobile-control"
     },
     {
       "name": "mobile-douyin",
-      "category": "phone/douyin",
-      "path": "skills/phone/douyin/mobile-douyin"
+      "category": "mobile/douyin",
+      "path": "skills/mobile/douyin/mobile-douyin"
     },
     {
       "name": "mobile-start",
-      "category": "phone/start",
-      "path": "skills/phone/start/mobile-start"
+      "category": "mobile/start",
+      "path": "skills/mobile/start/mobile-start"
     },
     {
       "name": "mobile-wechat",
-      "category": "phone/wechat",
-      "path": "skills/phone/wechat/mobile-wechat"
+      "category": "mobile/wechat",
+      "path": "skills/mobile/wechat/mobile-wechat"
     }
   ]
 }

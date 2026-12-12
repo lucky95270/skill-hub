@@ -1,38 +1,42 @@
 # 分类说明
 
-技能包按「手机 → 应用 → 技能包」三级目录归档，一个技能包一个目录，便于公开检索和按需安装。
+技能按「平台 → 应用 → 操作」三级归档，一个技能一个目录，便于公开检索与按需安装。
 
 ```text
-skills/phone/
-├── start/          # 从零开始（新手学习路径）
-│   └── mobile-start/
-├── control/        # 通用操控总则（所有 App 共用）
-│   └── mobile-control/
-├── wechat/         # 微信
-│   └── mobile-wechat/
-├── douyin/         # 抖音
-│   └── mobile-douyin/
-├── rail12306/      # 铁路12306
-│   └── mobile-12306/
-└── apps/           # 支付宝 / 高德 / 设置 / 系统能力
-    └── mobile-apps/
+skills/
+├── mobile/                        # 平台：手机
+│   ├── start/                     # 新手入口
+│   │   └── mobile-start/
+│   ├── control/                   # 通用总则
+│   │   └── mobile-control/
+│   ├── wechat/
+│   │   └── mobile-wechat/
+│   ├── douyin/
+│   │   └── mobile-douyin/
+│   ├── rail12306/
+│   │   └── mobile-12306/
+│   └── apps/
+│       └── mobile-apps/
+└── desktop/                       # 平台：电脑（规划中）
 ```
 
-## 分类规则
+## 规则
 
 | 层级 | 规则 | 示例 |
 |---|---|---|
-| 一级 | 设备类型，目前只有 `phone` | `phone` |
-| 二级 | 应用或能力域 | `start`、`wechat`、`douyin`、`rail12306`、`apps`、`control` |
-| 三级 | 具体技能包，目录名 = frontmatter `name` | `mobile-wechat` |
+| 一级（平台） | `mobile`、`desktop` | `skills/mobile` |
+| 二级（应用/能力域） | 应用名或能力域 | `wechat`、`rail12306`、`start`、`apps` |
+| 三级（操作技能） | 目录名 = frontmatter `name` | `mobile-wechat`、`mobile-12306-book` |
 
-- 同一 App 有多个技能包时，放在该 App 目录下并列，例如 `skills/phone/wechat/mobile-wechat-send/`、`skills/phone/wechat/mobile-wechat-read/`。
-- 跨 App 的通用能力放 `skills/phone/control/`。
-- 新增分类时，在 `manifest.json` 的 `categories` 里登记（可选），并补一个分类 `README.md`。
+命名约定：`<platform>-<app>[-<action>]`。
 
-## 新增一个技能包
+- 一个应用只有一份通用技能时：`mobile-wechat`
+- 一个应用拆成多个操作技能时：`mobile-12306-book`、`mobile-12306-grab`，并列放在 `skills/mobile/rail12306/` 下
+- 跨应用通用能力：放在 `start`（新手）、`control`（总则）
 
-1. 建目录：`skills/phone/<app>/<skill-name>/`，`<skill-name>` 以 `mobile-` 开头；
+## 新增技能
+
+1. 建目录：`skills/<platform>/<app>/<platform>-<app>-<action>/`；
 2. 写 `SKILL.md`，frontmatter 至少：
 
 ```yaml
@@ -40,9 +44,11 @@ skills/phone/
 name: mobile-example
 description: 一句话说明这个技能覆盖什么、适用什么环境
 whenToUse: 什么情况下该加载它
+source: 本技能结构为本项目原创整理
+verified: 说明最近一次核验方式与时间
 ---
 ```
 
-3. 正文建议包含：页面地图、真实元素文案、分步流程、验证判据、失败恢复、敏感边界；
-4. 运行 `node tools/validate.mjs`；
-5. 更新 `manifest.json` 与 `CHANGELOG.md`，提交 PR。
+3. 正文：页面地图 → 分步操作 → 验收判据 → 失败恢复 → 安全边界；
+4. `node tools/validate.mjs` 通过；
+5. 更新 `manifest.json`、`CHANGELOG.md`，提交 PR。

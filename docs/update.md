@@ -6,61 +6,49 @@
 
 ```json
 {
-  "name": "dsh-go-phone-skills",
-  "version": "1.1.0",
+  "name": "app-skills",
+  "version": "1.3.0",
   "notes": "更新说明",
   "updatedAt": "2026-12-12T00:00:00.000Z",
-  "url": "https://raw.githubusercontent.com/lucky95270/dsh-go-phone-skills/main/feed/phone-skills-1.1.0.tar.gz",
+  "url": "https://github.com/lucky95270/app-skills/releases/latest/download/app-skills-1.3.0.tar.gz",
   "sha256": "…",
-  "skills": ["mobile-control", "mobile-wechat", "mobile-douyin", "mobile-12306", "mobile-apps"]
+  "skills": ["mobile-start", "mobile-control", "mobile-wechat", "..."]
 }
 ```
 
-`url` 支持 `https://` 与 `file://`。安装器（`tools/install.mjs`）和 dsh-go 插件都可以读取它。
+Release 资产里同时附带 `latest.json`，所以更新源直接指向 Release：
+
+`https://github.com/lucky95270/app-skills/releases/latest/download/latest.json`
+
+（不要用 Raw 链接作默认更新源：Raw 有 CDN 缓存，新版本可能延迟生效。）
 
 ## 本地更新
 
 ```sh
 node tools/install.mjs check     # { current, latest, newer }
-node tools/install.mjs update    # 下载 → sha256 校验 → 解压覆盖 ~/.dsh/skills/mobile-*
+node tools/install.mjs update    # 下载 → sha256 校验 → 覆盖 ~/.dsh/skills/<技能>
 node tools/install.mjs list
 ```
 
-## 自动更新（dsh-go 插件）
+## 自动更新
 
-配套插件「手机操控台 → 技能包」面板提供：
-
-- 显示已安装版本 / 发布源版本 / 自动开关 / 上次检查
-- 检查更新、立即更新、重装本地版
-- 修改更新源（`file://` 或 `https://`）
-- 自动检查：引擎启动后 20 秒检查一次，运行中每 15 分钟判断是否到期（默认 6 小时）；发现新版自动下载、校验、覆盖安装
-
-也可以命令行维护：
-
-```sh
-node ~/.dsh/mobile-skillpack/update.mjs status
-node ~/.dsh/mobile-skillpack/update.mjs source https://github.com/lucky95270/dsh-go-phone-skills/releases/latest/download/latest.json
-```
+- 使用 dsh-go 插件「手机操控台 → 技能包」面板：可检查更新、立即更新、切换自动检查与更新源；
+- 或用自己的定时任务：每 6 小时执行一次 `node tools/install.mjs update`。
 
 ## 发布新版本（维护者）
 
 ```sh
 # 1. 修改技能与 CHANGELOG
-# 2. 生成发布包并更新 feed/latest.json、manifest.json
-node tools/publish.mjs --version 1.2.0 --notes "新增 xxx"
-# 3. 校验
+node tools/publish-skills.mjs --version 1.4.0 --notes "新增 xxx"
 node tools/validate.mjs
-node tools/publish.mjs --check
-# 4. 提交推送（GitHub Actions 会再跑一次校验）
-git add -A && git commit -m "release: 1.2.0" && git push
+node tools/publish-skills.mjs --check
+# 2. 提交并打标签（CI 会自动创建 Release，附带 latest.json 与压缩包）
+git add -A && git commit -m "release: 1.4.0" && git push
+git tag v1.4.0 && git push origin v1.4.0
 ```
 
-GitHub Actions：
-
-- `validate.yml`：push / PR 时校验结构、frontmatter、隐私与 feed 一致性
-- `release.yml`：推送 `v*` 标签时创建 Release 并附带 `feed` 产物
-- `weekly.yml`：每周一 03:00 UTC 体检（校验 + feed 一致性）
+> 约定：**每次改动都要提交到仓库**，发布版本一定要打 tag，否则自动更新源拿不到新版本。
 
 ## 版本号规则
 
-`主版本.次版本.修订号`：新增技能 → 次版本 +1；修正技能内容 → 修订号 +1；分类/结构不兼容调整 → 主版本 +1。
+`主版本.次版本.修订号`：新增技能 → 次版本 +1；修正技能内容 → 修订号 +1；结构/命名不兼容调整 → 主版本 +1。

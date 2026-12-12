@@ -13,7 +13,7 @@ import path from 'node:path'
 import crypto from 'node:crypto'
 import { spawnSync } from 'node:child_process'
 
-const DEFAULT_SOURCE = 'https://github.com/lucky95270/dsh-go-phone-skills/releases/latest/download/latest.json'
+const DEFAULT_SOURCE = 'https://github.com/lucky95270/app-skills/releases/latest/download/latest.json'
 const HOME = process.env.HOME || os.homedir()
 const args = process.argv.slice(2)
 const cmd = args[0] || 'install'
@@ -69,7 +69,7 @@ function sha256 (buf) {
 }
 
 function extract (buf) {
-  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'phone-skills-'))
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'app-skills-'))
   const file = path.join(tmp, 'pack.tar.gz')
   fs.writeFileSync(file, buf)
   const r = spawnSync('tar', ['-xzf', file, '-C', tmp], { encoding: 'utf8' })

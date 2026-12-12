@@ -1,5 +1,13 @@
 # 更新日志
 
+## 1.3.0
+
+- 项目更名为 **app-skills**（跨平台技能库），仓库地址 `lucky95270/app-skills`
+- 目录改为按平台分层：`skills/mobile/...`，新增 `skills/desktop/` 预留桌面端
+- 新增 [docs/roadmap.md](docs/roadmap.md)：12306 购票/抢票、微信自动回复、电脑端技能等规划
+- 技能 frontmatter 增加 `source` / `verified` 数据溯源信息
+- 发布器更名为 `tools/publish-skills.mjs`，发行包更名 `app-skills-<version>.tar.gz`
+
 ## 1.2.0
 
 - 新增 `mobile-start`：从零开始的 7 关学习路径（准备/读屏/发消息/读懂/核对/干活/安全），逐关验收

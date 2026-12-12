@@ -92,7 +92,7 @@ const readJson = (file, fallback) => { try { return JSON.parse(fs.readFileSync(f
 const manifest = readJson(path.join(ROOT, 'manifest.json'), null)
 const latest = readJson(path.join(ROOT, 'feed', 'latest.json'), null)
 if (!manifest) errors.push('缺 manifest.json')
-if (!latest) errors.push('缺 feed/latest.json（运行 node tools/publish.mjs）')
+if (!latest) errors.push('缺 feed/latest.json（运行 node tools/publish-skills.mjs）')
 if (manifest && latest) {
   if (manifest.version !== latest.version) errors.push(`版本不一致：manifest ${manifest.version} / feed ${latest.version}`)
   const names = new Set((manifest.skills || []).map((s) => s.name))
