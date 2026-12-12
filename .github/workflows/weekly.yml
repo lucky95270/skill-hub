@@ -16,4 +16,4 @@ jobs:
       - name: Validate skills and privacy
         run: node tools/validate.mjs
       - name: Verify feed consistency
-        run: node tools/publish.mjs --check
+        run: node tools/publish-skills.mjs --check

@@ -16,7 +16,7 @@ jobs:
         with:
           node-version: 20
       - name: Verify feed matches committed version
-        run: node tools/publish.mjs --check
+        run: node tools/publish-skills.mjs --check
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2
         with:
@@ -24,4 +24,4 @@ jobs:
           generate_release_notes: true
           files: |
             feed/latest.json
-            feed/phone-skills-*.tar.gz
+            feed/skill-hub-*.tar.gz
