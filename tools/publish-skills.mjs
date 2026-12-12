@@ -68,6 +68,9 @@ function build () {
   if (skills.length === 0) throw new Error('skills/ 下没有技能')
   const version = opt('--version', readJson(MANIFEST, {}).version || '0.0.0')
   const notes = opt('--notes', '')
+  if (!notes || !String(notes).trim()) {
+    throw new Error('发布必须填写 --notes：简要说明本次新增/优化/修改了什么（不允许静默打包）')
+  }
   const stage = fs.mkdtempSync(path.join(os.tmpdir(), 'skill-hub-stage-'))
   fs.mkdirSync(path.join(stage, 'skills'), { recursive: true })
   for (const skill of skills) fs.cpSync(skill.dir, path.join(stage, 'skills', skill.name), { recursive: true })
@@ -118,6 +121,29 @@ function build () {
     skills: entries,
   }
   writeJson(path.join(FEED, 'latest.json'), manifest)
+
+  // 发布说明：版本、日期、变更摘要 + CHANGELOG 对应段落
+  let changelog = ''
+  try {
+    const text = fs.readFileSync(path.join(ROOT, 'CHANGELOG.md'), 'utf8')
+    const start = text.indexOf(`## ${version}`)
+    if (start >= 0) {
+      const next = text.indexOf('\n## ', start + 3)
+      changelog = text.slice(start, next > 0 ? next : undefined).trim()
+    }
+  } catch {}
+  const releaseNotes = [
+    `# skill-hub v${version}`,
+    '',
+    `Released: ${new Date().toISOString().slice(0, 10)}`,
+    '',
+    `## 本次说明`,
+    '',
+    notes,
+    '',
+    changelog ? `## 变更明细\n\n${changelog}` : '',
+  ].filter((x) => x !== undefined && x !== null).join('\n') + '\n'
+  fs.writeFileSync(path.join(FEED, 'RELEASE_NOTES.md'), releaseNotes)
 
   const repoManifest = readJson(MANIFEST, {})
   writeJson(MANIFEST, {

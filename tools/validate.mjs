@@ -122,6 +122,9 @@ walk(ROOT, (file) => {
 for (const f of ['README.md', 'README.en.md', 'README.ru.md', 'README.vi.md',
   'README.es.md', 'README.pt.md', 'README.fr.md', 'README.de.md', 'README.ja.md', 'README.ko.md',
   'docs/en/README.md', 'docs/zh/README.md', 'docs/ru/README.md', 'docs/vi/README.md',
+  'deploy/README.md', 'deploy/zh.md', 'deploy/en.md', 'deploy/ru.md', 'deploy/vi.md',
+  'deploy/es.md', 'deploy/pt.md', 'deploy/fr.md', 'deploy/de.md', 'deploy/ja.md', 'deploy/ko.md',
+  'tools/star-check.mjs',
   'CONTRIBUTING.md', 'SECURITY.md', 'LICENSE']) {
   if (!fs.existsSync(path.join(ROOT, f))) errors.push(`缺 ${f}`)
 }
@@ -148,6 +151,15 @@ if (manifest && latest) {
   for (const lang of LANGS) {
     if (!(latest.languages || []).includes(lang)) errors.push(`feed/latest.json 缺语言 ${lang}`)
   }
+  // 发版说明：CHANGELOG 必须有当前版本段落，RELEASE_NOTES 必须匹配当前版本
+  try {
+    const changelog = fs.readFileSync(path.join(ROOT, 'CHANGELOG.md'), 'utf8')
+    if (!changelog.includes(`## ${manifest.version}`)) errors.push(`CHANGELOG.md 缺 v${manifest.version} 的变更说明`)
+  } catch { errors.push('缺 CHANGELOG.md') }
+  try {
+    const notes = fs.readFileSync(path.join(ROOT, 'feed', 'RELEASE_NOTES.md'), 'utf8')
+    if (!notes.includes(manifest.version)) errors.push('feed/RELEASE_NOTES.md 与当前版本不一致（重新运行 publish-skills）')
+  } catch { errors.push('缺 feed/RELEASE_NOTES.md（发布说明）') }
 }
 
 console.table(rows)

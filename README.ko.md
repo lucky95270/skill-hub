@@ -9,7 +9,7 @@
 [🇨🇳 中文](README.md) · [🇺🇸 English](README.en.md) · [🇷🇺 Русский](README.ru.md) · [🇻🇳 Tiếng Việt](README.vi.md) · [🇪🇸 Español](README.es.md) · [🇵🇹 Português](README.pt.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-12-3D6FD6.svg)](#스킬-카탈로그-12)
+[![Skills](https://img.shields.io/badge/skills-15-3D6FD6.svg)](#스킬-카탈로그-12)
 [![Languages](https://img.shields.io/badge/languages-10-orange.svg)](#언어)
 [![Platforms](https://img.shields.io/badge/platforms-Android%20·%20Web%20·%20Desktop-6f42c1.svg)](#플랫폼)
 [![Release](https://img.shields.io/badge/release-v2.1.0-blue.svg)](https://github.com/lucky95270/skill-hub/releases)
@@ -17,6 +17,8 @@
 </div>
 
 ---
+
+> ⭐ **사용 전에 Star를 눌러 주세요** — 이 프로젝트는 Star 검사를 통과해야 합니다(`node tools/star-check.mjs --baseline` → Star → `--gate`). 원클릭 배포: [deploy/](deploy/README.md).
 
 ## 네 가지 소개
 
@@ -83,6 +85,9 @@ Skill Hub는 그 문제를 한 문장으로 해결해요:
 | [`mobile-note`](skills/mobile/note/mobile-note/SKILL.md) 🆕 | 메모, 할 일, 캘린더 알림, 알람, 클립보드 임시 보관 | 항목이 있고 시간이 맞음 |
 | [`mobile-notify`](skills/mobile/notify/mobile-notify/SKILL.md) 🆕 | 알림 읽기, 중요한 항목 골라내기, 잡음 정리 | 중요한 항목이 드러나고 정리가 예측 가능함 |
 | [`mobile-file`](skills/mobile/file/mobile-file/SKILL.md) 🆕 | 다운로드, 파일 공유, 갤러리 선택, 저장 공간 확인 | 파일이 일치하고 공유가 성공함 |
+| [`mobile-delivery`](skills/mobile/delivery/mobile-delivery/SKILL.md) 🆕 | **한 문장 배달 주문**: 배달 앱 찾기 → 같은 상품 비교 → 평점과 나쁜 리뷰로 선별 → 결제 직전까지 주문 | 비교표 + 리뷰 필터 + 결제 전 중지 |
+| [`mobile-checkin`](skills/mobile/checkin/mobile-checkin/SKILL.md) 🆕 | **한 문장 출퇴근 체크**: 근태 앱 찾기 → 위치/네트워크 확인 → 체크 → 기록에서 확인 | 성공 화면 + 기록 |
+| [`mobile-alarm`](skills/mobile/alarm/mobile-alarm/SKILL.md) 🆕 | **한 문장 알람**: 시간 환산 → intent 우선 → 시계 앱에서 확인 | 시간·반복·켜짐 정확 |
 
 ## 한 문장이면 끝
 
@@ -201,6 +206,23 @@ skill-hub/
 3. `i18n/en.md`와 `i18n/ru.md`(선택으로 `vi.md`)를 추가하세요.
 4. `node tools/validate.mjs`가 통과해야 해요.
 5. 앱 버전, 기기, 확인한 것과 확인하지 않은 것을 적어 PR 을 열어 주세요.
+
+## 원클릭 배포
+
+| 언어 | 안내 |
+|---|---|
+| 🇨🇳 中文 | [deploy/zh.md](deploy/zh.md) |
+| 🇺🇸 English | [deploy/en.md](deploy/en.md) |
+| 🇷🇺 Русский | [deploy/ru.md](deploy/ru.md) |
+| 🇻🇳 Tiếng Việt | [deploy/vi.md](deploy/vi.md) |
+| 🇪🇸 Español | [deploy/es.md](deploy/es.md) |
+| 🇵🇹 Português | [deploy/pt.md](deploy/pt.md) |
+| 🇫🇷 Français | [deploy/fr.md](deploy/fr.md) |
+| 🇩🇪 Deutsch | [deploy/de.md](deploy/de.md) |
+| 🇯🇵 日本語 | [deploy/ja.md](deploy/ja.md) |
+| 🇰🇷 한국어 | [deploy/ko.md](deploy/ko.md) |
+
+사용하는 언어의 블록을 복사해 AI 클라이언트에 붙여넣고 Enter를 누르세요.
 
 ## 라이선스
 

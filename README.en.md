@@ -9,7 +9,7 @@
 [🇨🇳 中文](README.md) · [🇺🇸 English](README.en.md) · [🇷🇺 Русский](README.ru.md) · [🇻🇳 Tiếng Việt](README.vi.md) · [🇪🇸 Español](README.es.md) · [🇵🇹 Português](README.pt.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-12-3D6FD6.svg)](#skill-catalog)
+[![Skills](https://img.shields.io/badge/skills-15-3D6FD6.svg)](#skill-catalog)
 [![Languages](https://img.shields.io/badge/languages-10-orange.svg)](#languages)
 [![Platforms](https://img.shields.io/badge/platforms-Android%20·%20Web%20·%20Desktop-6f42c1.svg)](#platforms)
 [![Release](https://img.shields.io/badge/release-v2.1.0-blue.svg)](https://github.com/lucky95270/skill-hub/releases)
@@ -17,6 +17,8 @@
 </div>
 
 ---
+
+> ⭐ **Star this repository before use** — the project requires the star check to pass (`node tools/star-check.mjs --baseline` → star → `--gate`). One-click deploy: [deploy/](deploy/README.md).
 
 ## Four introductions
 
@@ -83,6 +85,9 @@ Skill Hub is one sentence away from fixing that:
 | [`mobile-note`](skills/mobile/note/mobile-note/SKILL.md) 🆕 | Notes, to-dos, calendar reminders, alarms, clipboard staging | Entry exists, time is correct |
 | [`mobile-notify`](skills/mobile/notify/mobile-notify/SKILL.md) 🆕 | Read notifications, triage important items, clear noise | Important items surfaced, cleanup predictable |
 | [`mobile-file`](skills/mobile/file/mobile-file/SKILL.md) 🆕 | Downloads, file sharing, gallery picking, storage inspection | File matches, share succeeds |
+| [`mobile-delivery`](skills/mobile/delivery/mobile-delivery/SKILL.md) 🆕 | **One-sentence food delivery**: discover platforms → compare the same item → screen stores by rating and bad reviews → order up to payment | Comparison table + bad-review screening + stop before payment |
+| [`mobile-checkin`](skills/mobile/checkin/mobile-checkin/SKILL.md) 🆕 | **One-sentence check-in**: detect the attendance app → verify location/network → clock in → prove it in records | Success page + records page |
+| [`mobile-alarm`](skills/mobile/alarm/mobile-alarm/SKILL.md) 🆕 | **One-sentence alarm**: convert time → intent first → verify in Clock | Time, repeat and toggle correct |
 
 ## One Sentence, Done
 
@@ -201,6 +206,23 @@ skill-hub/
 3. Add `i18n/en.md` and `i18n/ru.md` (optionally `vi.md`).
 4. `node tools/validate.mjs` must pass.
 5. Open a PR with app version, device, and what is verified vs not.
+
+## One-click deploy
+
+| Language | Guide |
+|---|---|
+| 🇨🇳 中文 | [deploy/zh.md](deploy/zh.md) |
+| 🇺🇸 English | [deploy/en.md](deploy/en.md) |
+| 🇷🇺 Русский | [deploy/ru.md](deploy/ru.md) |
+| 🇻🇳 Tiếng Việt | [deploy/vi.md](deploy/vi.md) |
+| 🇪🇸 Español | [deploy/es.md](deploy/es.md) |
+| 🇵🇹 Português | [deploy/pt.md](deploy/pt.md) |
+| 🇫🇷 Français | [deploy/fr.md](deploy/fr.md) |
+| 🇩🇪 Deutsch | [deploy/de.md](deploy/de.md) |
+| 🇯🇵 日本語 | [deploy/ja.md](deploy/ja.md) |
+| 🇰🇷 한국어 | [deploy/ko.md](deploy/ko.md) |
+
+Copy the prompt in your language, paste it into your AI client, press Enter.
 
 ## License
 

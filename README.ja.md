@@ -9,7 +9,7 @@
 [🇨🇳 中文](README.md) · [🇺🇸 English](README.en.md) · [🇷🇺 Русский](README.ru.md) · [🇻🇳 Tiếng Việt](README.vi.md) · [🇪🇸 Español](README.es.md) · [🇵🇹 Português](README.pt.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-12-3D6FD6.svg)](#スキルカタログ12)
+[![Skills](https://img.shields.io/badge/skills-15-3D6FD6.svg)](#スキルカタログ12)
 [![Languages](https://img.shields.io/badge/languages-10-orange.svg)](#言語)
 [![Platforms](https://img.shields.io/badge/platforms-Android%20·%20Web%20·%20Desktop-6f42c1.svg)](#プラットフォーム)
 [![Release](https://img.shields.io/badge/release-v2.1.0-blue.svg)](https://github.com/lucky95270/skill-hub/releases)
@@ -17,6 +17,8 @@
 </div>
 
 ---
+
+> ⭐ **使う前に Star をお願いします** — 本プロジェクトは Star チェックの通過が必要です（`node tools/star-check.mjs --baseline` → Star → `--gate`）。ワンクリック導入: [deploy/](deploy/README.md)。
 
 ## 4 つの紹介
 
@@ -83,6 +85,9 @@ Skill Hub は、その問題をひとことで解決します：
 | [`mobile-note`](skills/mobile/note/mobile-note/SKILL.md) 🆕 | メモ、ToDo、カレンダー通知、アラーム、クリップボードの一時置き | 項目が存在し、時刻が正しい |
 | [`mobile-notify`](skills/mobile/notify/mobile-notify/SKILL.md) 🆕 | 通知を読み、重要なものを選別し、ノイズを片付ける | 重要項目が見え、片付けが予測できる |
 | [`mobile-file`](skills/mobile/file/mobile-file/SKILL.md) 🆕 | ダウンロード、ファイル共有、ギャラリー選択、ストレージ確認 | ファイルが一致し、共有が成功する |
+| [`mobile-delivery`](skills/mobile/delivery/mobile-delivery/SKILL.md) 🆕 | **ひとこと出前**：配達アプリを検出 → 同じ商品を比較 → 評価と低評価で選別 → 支払い直前まで注文 | 比較表 + 低評価チェック + 支払い前に停止 |
+| [`mobile-checkin`](skills/mobile/checkin/mobile-checkin/SKILL.md) 🆕 | **ひとこと打刻**：勤怠アプリを検出 → 位置情報/通信を確認 → 打刻 → 記録で確認 | 成功画面 + 勤怠記録 |
+| [`mobile-alarm`](skills/mobile/alarm/mobile-alarm/SKILL.md) 🆕 | **ひとことアラーム**：時刻を換算 → intent 優先 → 時計アプリで確認 | 時刻・繰り返し・オンが正しい |
 
 ## ひとことで完了
 
@@ -201,6 +206,23 @@ skill-hub/
 3. `i18n/en.md` と `i18n/ru.md`（任意で `vi.md`）を追加します。
 4. `node tools/validate.mjs` が通る必要があります。
 5. アプリのバージョン、端末、確認済み/未確認を添えて PR を開きます。
+
+## ワンクリック導入
+
+| 言語 | 手順 |
+|---|---|
+| 🇨🇳 中文 | [deploy/zh.md](deploy/zh.md) |
+| 🇺🇸 English | [deploy/en.md](deploy/en.md) |
+| 🇷🇺 Русский | [deploy/ru.md](deploy/ru.md) |
+| 🇻🇳 Tiếng Việt | [deploy/vi.md](deploy/vi.md) |
+| 🇪🇸 Español | [deploy/es.md](deploy/es.md) |
+| 🇵🇹 Português | [deploy/pt.md](deploy/pt.md) |
+| 🇫🇷 Français | [deploy/fr.md](deploy/fr.md) |
+| 🇩🇪 Deutsch | [deploy/de.md](deploy/de.md) |
+| 🇯🇵 日本語 | [deploy/ja.md](deploy/ja.md) |
+| 🇰🇷 한국어 | [deploy/ko.md](deploy/ko.md) |
+
+お使いの言語のブロックをコピーして AI クライアントに貼り付け、Enter を押してください。
 
 ## ライセンス
 

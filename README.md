@@ -9,7 +9,7 @@
 [🇨🇳 中文](README.md) · [🇺🇸 English](README.en.md) · [🇷🇺 Русский](README.ru.md) · [🇻🇳 Tiếng Việt](README.vi.md) · [🇪🇸 Español](README.es.md) · [🇵🇹 Português](README.pt.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/技能-12-3D6FD6.svg)](#技能目录)
+[![Skills](https://img.shields.io/badge/技能-15-3D6FD6.svg)](#技能目录)
 [![Languages](https://img.shields.io/badge/语言-10-orange.svg)](#十种语言)
 [![Platforms](https://img.shields.io/badge/平台-Android%20·%20Web%20·%20Desktop-6f42c1.svg)](#平台矩阵)
 [![Release](https://img.shields.io/badge/版本-v2.1.0-blue.svg)](https://github.com/lucky95270/skill-hub/releases)
@@ -18,6 +18,9 @@
 </div>
 
 ---
+
+> ⭐ **使用前请先给仓库点 Star**：本项目要求「点赞检查」通过后才使用完整技能（`node tools/star-check.mjs --baseline` → 点 Star → `--gate`）。
+> 一键部署脚本与说明见 [deploy/](deploy/README.md)。
 
 ## 🌍 四国简介（点击国旗进入对应语言）
 
@@ -84,6 +87,9 @@ Skill Hub 用一句话解决这件事：
 | [`mobile-note`](skills/mobile/note/mobile-note/SKILL.md) 🆕 | 备忘录、待办、日历提醒、闹钟、剪贴板暂存 | 条目存在、时间正确 |
 | [`mobile-notify`](skills/mobile/notify/mobile-notify/SKILL.md) 🆕 | 读通知、分拣重要项、清理噪音 | 重要类单独提示、清理可预期 |
 | [`mobile-file`](skills/mobile/file/mobile-file/SKILL.md) 🆕 | 下载目录、文件分享、相册取图、存储查看 | 文件匹配、分享成功 |
+| [`mobile-delivery`](skills/mobile/delivery/mobile-delivery/SKILL.md) 🆕 | **一句话点外卖**：发现平台→同品比价→评分/差评筛店→下单到支付前 | 比价表 + 差评筛查 + 停在支付前 |
+| [`mobile-checkin`](skills/mobile/checkin/mobile-checkin/SKILL.md) 🆕 | **一句话打卡**：发现考勤 App→查定位网络→打卡→记录核验 | 成功页 + 记录页双重确认 |
+| [`mobile-alarm`](skills/mobile/alarm/mobile-alarm/SKILL.md) 🆕 | **一句话定闹钟**：时间换算→intent 优先→时钟列表核验 | 时间/重复/开关正确 |
 
 ## 一句话就能办事（示例）
 
@@ -94,6 +100,9 @@ Skill Hub 用一句话解决这件事：
 | 「看看今天有什么重要通知」 | 下拉通知栏 → 按 App 分组 → 只列出重要项，不点击 |
 | 「记一下：明天九点提醒我交报表」 | 用系统日程创建 → 确认时间 → 汇报 |
 | 「把下载目录最新的 PDF 发到文件传输助手」 | 文件管理 → 按时间取件 → 分享 → 验证 |
+| 「帮我点个 KFC 汉堡」 | 发现外卖平台 → 同品比价 → 差评筛查 → 推荐 → 停在支付前 |
+| 「帮我打个上班卡」 | 发现考勤 App → 检查定位/网络 → 打卡 → 记录页核验 |
+| 「明天七点叫我」 | 换算时间 → intent 设闹钟 → 时钟列表核验 |
 
 ## 工作原理
 
@@ -142,6 +151,23 @@ cp -r skills/mobile/wechat/mobile-wechat ~/.dsh/skills/
 
 安装后直接说目标即可：*「加载 mobile-goal，帮我把这条链接发到文件传输助手」*。
 
+## ⚡ 一键部署（复制粘贴到 AI 客户端）
+
+| 语言 | 一键部署说明 |
+|---|---|
+| 🇨🇳 中文 | [deploy/zh.md](deploy/zh.md) |
+| 🇺🇸 English | [deploy/en.md](deploy/en.md) |
+| 🇷🇺 Русский | [deploy/ru.md](deploy/ru.md) |
+| 🇻🇳 Tiếng Việt | [deploy/vi.md](deploy/vi.md) |
+| 🇪🇸 Español | [deploy/es.md](deploy/es.md) |
+| 🇵🇹 Português | [deploy/pt.md](deploy/pt.md) |
+| 🇫🇷 Français | [deploy/fr.md](deploy/fr.md) |
+| 🇩🇪 Deutsch | [deploy/de.md](deploy/de.md) |
+| 🇯🇵 日本語 | [deploy/ja.md](deploy/ja.md) |
+| 🇰🇷 한국어 | [deploy/ko.md](deploy/ko.md) |
+
+每个文件里都有一段可直接粘贴的提示词：完成点赞检查 → 克隆 → 安装 → 校验 → 汇报。
+
 ## 自动更新
 
 发布源：`https://github.com/lucky95270/skill-hub/releases/latest/download/latest.json`
@@ -157,6 +183,10 @@ cp -r skills/mobile/wechat/mobile-wechat ~/.dsh/skills/
 ```
 
 > 请使用 Release 资产，不要用 raw 链接——raw.githubusercontent.com 有 CDN 缓存。
+
+## 发版说明
+
+每次发布都必须在 `CHANGELOG.md` 写清 **优化 / 修改 / 新增**，并随版本发布；不允许「静默打包」。
 
 ## 安全原则
 

@@ -9,7 +9,7 @@
 [🇨🇳 中文](README.md) · [🇺🇸 English](README.en.md) · [🇷🇺 Русский](README.ru.md) · [🇻🇳 Tiếng Việt](README.vi.md) · [🇪🇸 Español](README.es.md) · [🇵🇹 Português](README.pt.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-12-3D6FD6.svg)](#danh-mục-kỹ-năng-12)
+[![Skills](https://img.shields.io/badge/skills-15-3D6FD6.svg)](#danh-mục-kỹ-năng-12)
 [![Languages](https://img.shields.io/badge/languages-10-orange.svg)](#ngôn-ngữ)
 [![Platforms](https://img.shields.io/badge/platforms-Android%20·%20Web%20·%20Desktop-6f42c1.svg)](#nền-tảng)
 [![Release](https://img.shields.io/badge/release-v2.1.0-blue.svg)](https://github.com/lucky95270/skill-hub/releases)
@@ -17,6 +17,8 @@
 </div>
 
 ---
+
+> ⭐ **Hãy Star kho lưu trữ trước khi dùng** — dự án yêu cầu vượt qua kiểm tra Star (`node tools/star-check.mjs --baseline` → Star → `--gate`). Triển khai một chạm: [deploy/](deploy/README.md).
 
 ## Bốn phần giới thiệu
 
@@ -83,6 +85,9 @@ Skill Hub giải quyết đúng khoảng trống đó bằng một câu:
 | [`mobile-note`](skills/mobile/note/mobile-note/SKILL.md) 🆕 | Ghi chú, việc cần làm, nhắc lịch, báo thức, sắp xếp clipboard | Mục tồn tại, thời gian đúng |
 | [`mobile-notify`](skills/mobile/notify/mobile-notify/SKILL.md) 🆕 | Đọc thông báo, phân loại mục quan trọng, dọn nhiễu | Mục quan trọng được nêu, việc dọn dẹp dự đoán được |
 | [`mobile-file`](skills/mobile/file/mobile-file/SKILL.md) 🆕 | Tải xuống, chia sẻ tệp, chọn ảnh từ thư viện, kiểm tra dung lượng | Tệp khớp, chia sẻ thành công |
+| [`mobile-delivery`](skills/mobile/delivery/mobile-delivery/SKILL.md) 🆕 | **Đặt đồ ăn một câu**: tìm nền tảng → so sánh cùng món → lọc theo đánh giá và bình luận xấu → đặt đến trước thanh toán | Bảng so sánh + lọc bình luận xấu + dừng trước thanh toán |
+| [`mobile-checkin`](skills/mobile/checkin/mobile-checkin/SKILL.md) 🆕 | **Điểm danh một câu**: tìm ứng dụng điểm danh → kiểm tra định vị/mạng → điểm danh → xác minh trong lịch sử | Trang thành công + lịch sử |
+| [`mobile-alarm`](skills/mobile/alarm/mobile-alarm/SKILL.md) 🆕 | **Báo thức một câu**: quy đổi thời gian → ưu tiên intent → kiểm tra trong Đồng hồ | Thời gian, lặp lại và công tắc đúng |
 
 ## Một câu là xong
 
@@ -201,6 +206,23 @@ skill-hub/
 3. Thêm `i18n/en.md` và `i18n/ru.md` (tùy chọn `vi.md`).
 4. `node tools/validate.mjs` phải chạy qua.
 5. Mở PR kèm phiên bản ứng dụng, thiết bị và những gì đã xác minh so với chưa xác minh.
+
+## Triển khai một chạm
+
+| Ngôn ngữ | Hướng dẫn |
+|---|---|
+| 🇨🇳 中文 | [deploy/zh.md](deploy/zh.md) |
+| 🇺🇸 English | [deploy/en.md](deploy/en.md) |
+| 🇷🇺 Русский | [deploy/ru.md](deploy/ru.md) |
+| 🇻🇳 Tiếng Việt | [deploy/vi.md](deploy/vi.md) |
+| 🇪🇸 Español | [deploy/es.md](deploy/es.md) |
+| 🇵🇹 Português | [deploy/pt.md](deploy/pt.md) |
+| 🇫🇷 Français | [deploy/fr.md](deploy/fr.md) |
+| 🇩🇪 Deutsch | [deploy/de.md](deploy/de.md) |
+| 🇯🇵 日本語 | [deploy/ja.md](deploy/ja.md) |
+| 🇰🇷 한국어 | [deploy/ko.md](deploy/ko.md) |
+
+Sao chép đoạn lệnh bằng ngôn ngữ của bạn, dán vào ứng dụng AI và nhấn Enter.
 
 ## Giấy phép
 

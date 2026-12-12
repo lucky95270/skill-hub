@@ -1,6 +1,6 @@
 {
-  "version": "2.1.0",
-  "updatedAt": "2026-12-12T07:32:42.213Z",
+  "version": "2.2.0",
+  "updatedAt": "2026-12-12T07:53:20.059Z",
   "skills": [
     {
       "name": "mobile-12306",
@@ -29,6 +29,35 @@
         "vi": true
       },
       "path": "skills/mobile/rail12306/mobile-12306"
+    },
+    {
+      "name": "mobile-alarm",
+      "platform": "mobile",
+      "category": "mobile/alarm",
+      "app": "alarm",
+      "description": {
+        "zh": "一句话定闹钟/计时器：优先用系统 intent 创建，必要时在时钟 App 手动设置，设置重复规则与标签，并在时钟列表验收。",
+        "en": "One-sentence alarms and timers: create via system intent first, fall back to the Clock app, set repeat days and labels, and verify in the alarm list.",
+        "ru": "Будильники и таймеры одной фразой: через системный intent, при необходимости вручную в «Часах», с повтором, меткой и проверкой.",
+        "vi": "Đặt báo thức và hẹn giờ bằng một câu — ưu tiên tạo bằng intent hệ thống, nếu bị chặn thì đặt thủ công trong ứng dụng Đồng hồ, cấu hình ngày lặp và nhãn, rồi kiểm tra lại trong danh sách báo thức. Viết cho Android 14+ với dsh-go 1.8.x làm môi trường tham chiếu."
+      },
+      "actions": [
+        "alarm",
+        "timer",
+        "verify"
+      ],
+      "tags": [
+        "alarm",
+        "timer",
+        "clock",
+        "reminder"
+      ],
+      "i18n": {
+        "en": true,
+        "ru": true,
+        "vi": true
+      },
+      "path": "skills/mobile/alarm/mobile-alarm"
     },
     {
       "name": "mobile-apps",
@@ -60,6 +89,35 @@
       "path": "skills/mobile/apps/mobile-apps"
     },
     {
+      "name": "mobile-checkin",
+      "platform": "mobile",
+      "category": "mobile/checkin",
+      "app": "checkin",
+      "description": {
+        "zh": "一句话打卡签到：自动发现本机考勤 App（移动考勤/钉钉/企业微信/学习通等），检查定位与网络、完成上下班或签到，并在记录页验收。",
+        "en": "One-sentence check-in: detect the device's attendance app, verify location and network, perform clock-in/out or daily check-in, and prove it in the records page.",
+        "ru": "Отметка одной фразой: поиск приложения учёта, проверка геолокации и сети, отметка прихода/ухода и подтверждение в журнале.",
+        "vi": "Chấm công bằng một câu — tự phát hiện ứng dụng chấm công trên máy, kiểm tra vị trí và mạng, hoàn tất chấm công vào/ra hoặc điểm danh hằng ngày, rồi kiểm chứng trên trang lịch sử. Viết cho Android 14+ với dsh-go 1.8.x làm môi trường tham chiếu."
+      },
+      "actions": [
+        "discover",
+        "clockin",
+        "verify"
+      ],
+      "tags": [
+        "attendance",
+        "checkin",
+        "work",
+        "location"
+      ],
+      "i18n": {
+        "en": true,
+        "ru": true,
+        "vi": true
+      },
+      "path": "skills/mobile/checkin/mobile-checkin"
+    },
+    {
       "name": "mobile-control",
       "platform": "mobile",
       "category": "mobile/control",
@@ -88,6 +146,36 @@
         "vi": true
       },
       "path": "skills/mobile/control/mobile-control"
+    },
+    {
+      "name": "mobile-delivery",
+      "platform": "mobile",
+      "category": "mobile/delivery",
+      "app": "delivery",
+      "description": {
+        "zh": "一句话点外卖：自动发现本机外卖平台、对比同一商品价格与配送、按评分/月售/差评率筛店，给出推荐并下单到支付前；用户没说平台或店铺时按最近使用+性价比决策。",
+        "en": "One-sentence food delivery: discover installed delivery apps, compare prices and fees for the same item, screen stores by rating/sales/bad reviews, recommend, and place the order up to payment.",
+        "ru": "Заказ еды одной фразой: поиск установленных приложений доставки, сравнение цен и сборов, отбор по рейтингу/продажам/негативным отзывам и оформление до оплаты.",
+        "vi": "Đặt đồ ăn giao tận nơi bằng một câu — tự phát hiện ứng dụng giao đồ ăn trên máy, so sánh giá và phí của cùng một món, lọc cửa hàng theo điểm đánh giá, lượt bán và đánh giá xấu, đưa ra gợi ý rồi đặt đến trước bước thanh toán. Viết cho Android 14+ với dsh-go 1.8.x làm môi trường tham chiếu."
+      },
+      "actions": [
+        "discover",
+        "compare",
+        "order"
+      ],
+      "tags": [
+        "delivery",
+        "meituan",
+        "eleme",
+        "food",
+        "comparison"
+      ],
+      "i18n": {
+        "en": true,
+        "ru": true,
+        "vi": true
+      },
+      "path": "skills/mobile/delivery/mobile-delivery"
     },
     {
       "name": "mobile-douyin",

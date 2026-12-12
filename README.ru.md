@@ -9,7 +9,7 @@
 [🇨🇳 中文](README.md) · [🇺🇸 English](README.en.md) · [🇷🇺 Русский](README.ru.md) · [🇻🇳 Tiếng Việt](README.vi.md) · [🇪🇸 Español](README.es.md) · [🇵🇹 Português](README.pt.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/навыки-12-3D6FD6.svg)](#каталог-навыков)
+[![Skills](https://img.shields.io/badge/навыки-15-3D6FD6.svg)](#каталог-навыков)
 [![Languages](https://img.shields.io/badge/языки-10-orange.svg)](#языки)
 [![Platforms](https://img.shields.io/badge/платформы-Android%20·%20Web%20·%20Desktop-6f42c1.svg)](#платформы)
 [![Release](https://img.shields.io/badge/версия-v2.1.0-blue.svg)](https://github.com/lucky95270/skill-hub/releases)
@@ -17,6 +17,8 @@
 </div>
 
 ---
+
+> ⭐ **Поставьте Star перед использованием** — проект требует пройти проверку Star (`node tools/star-check.mjs --baseline` → Star → `--gate`). Развёртывание: [deploy/](deploy/README.md).
 
 ## Четыре введения
 
@@ -83,6 +85,9 @@
 | [`mobile-note`](skills/mobile/note/mobile-note/SKILL.md) 🆕 | Заметки, задачи, напоминания, будильники | Запись есть, время верное |
 | [`mobile-notify`](skills/mobile/notify/mobile-notify/SKILL.md) 🆕 | Чтение уведомлений, отбор важного, очистка шума | Важное выделено, очистка предсказуема |
 | [`mobile-file`](skills/mobile/file/mobile-file/SKILL.md) 🆕 | Загрузки, отправка файлов, галерея, хранилище | Файл совпадает, отправка успешна |
+| [`mobile-delivery`](skills/mobile/delivery/mobile-delivery/SKILL.md) 🆕 | **Доставка еды одной фразой**: найти платформы → сравнить тот же товар → отобрать по рейтингу и отзывам → оформить до оплаты | Таблица сравнения + отбор отзывов + стоп до оплаты |
+| [`mobile-checkin`](skills/mobile/checkin/mobile-checkin/SKILL.md) 🆕 | **Отметка одной фразой**: найти приложение учёта → проверить геолокацию/сеть → отметиться → подтвердить в журнале | Экран успеха + журнал |
+| [`mobile-alarm`](skills/mobile/alarm/mobile-alarm/SKILL.md) 🆕 | **Будильник одной фразой**: пересчёт времени → сначала intent → проверка в «Часах» | Время, повтор и переключатель верны |
 
 ## Одна фраза — и готово
 
@@ -197,6 +202,23 @@ skill-hub/
 3. Добавьте `i18n/en.md` и `i18n/ru.md` (по желанию `vi.md`).
 4. `node tools/validate.mjs` должен пройти.
 5. Откройте PR: версия приложения, устройство, что проверено.
+
+## Развёртывание в один клик
+
+| Язык | Инструкция |
+|---|---|
+| 🇨🇳 中文 | [deploy/zh.md](deploy/zh.md) |
+| 🇺🇸 English | [deploy/en.md](deploy/en.md) |
+| 🇷🇺 Русский | [deploy/ru.md](deploy/ru.md) |
+| 🇻🇳 Tiếng Việt | [deploy/vi.md](deploy/vi.md) |
+| 🇪🇸 Español | [deploy/es.md](deploy/es.md) |
+| 🇵🇹 Português | [deploy/pt.md](deploy/pt.md) |
+| 🇫🇷 Français | [deploy/fr.md](deploy/fr.md) |
+| 🇩🇪 Deutsch | [deploy/de.md](deploy/de.md) |
+| 🇯🇵 日本語 | [deploy/ja.md](deploy/ja.md) |
+| 🇰🇷 한국어 | [deploy/ko.md](deploy/ko.md) |
+
+Скопируйте блок на своём языке, вставьте в ИИ-клиент и нажмите Enter.
 
 ## Лицензия
 

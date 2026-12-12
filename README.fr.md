@@ -9,7 +9,7 @@
 [🇨🇳 中文](README.md) · [🇺🇸 English](README.en.md) · [🇷🇺 Русский](README.ru.md) · [🇻🇳 Tiếng Việt](README.vi.md) · [🇪🇸 Español](README.es.md) · [🇵🇹 Português](README.pt.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-12-3D6FD6.svg)](#skill-catalog)
+[![Skills](https://img.shields.io/badge/skills-15-3D6FD6.svg)](#skill-catalog)
 [![Languages](https://img.shields.io/badge/languages-10-orange.svg)](#languages)
 [![Platforms](https://img.shields.io/badge/platforms-Android%20·%20Web%20·%20Desktop-6f42c1.svg)](#platforms)
 [![Release](https://img.shields.io/badge/release-v2.1.0-blue.svg)](https://github.com/lucky95270/skill-hub/releases)
@@ -17,6 +17,8 @@
 </div>
 
 ---
+
+> ⭐ **Ajoutez une étoile avant utilisation** — le projet exige de réussir la vérification d’étoile (`node tools/star-check.mjs --baseline` → étoile → `--gate`). Déploiement en un clic : [deploy/](deploy/README.md).
 
 ## Quatre présentations
 
@@ -83,6 +85,9 @@ Skill Hub est à une phrase de régler ça :
 | [`mobile-note`](skills/mobile/note/mobile-note/SKILL.md) 🆕 | Notes, tâches, rappels d'agenda, alarmes, préparation du presse-papiers | L'entrée existe, l'heure est correcte |
 | [`mobile-notify`](skills/mobile/notify/mobile-notify/SKILL.md) 🆕 | Lire les notifications, trier l'important, nettoyer le bruit | L'important ressort, le nettoyage est prévisible |
 | [`mobile-file`](skills/mobile/file/mobile-file/SKILL.md) 🆕 | Téléchargements, partage de fichiers, choix dans la galerie, inspection du stockage | Le fichier correspond, le partage réussit |
+| [`mobile-delivery`](skills/mobile/delivery/mobile-delivery/SKILL.md) 🆕 | **Commander à manger en une phrase** : détecter les plateformes → comparer le même produit → filtrer par note et avis négatifs → commander jusqu’au paiement | Tableau comparatif + filtrage des avis + arrêt avant paiement |
+| [`mobile-checkin`](skills/mobile/checkin/mobile-checkin/SKILL.md) 🆕 | **Pointage en une phrase** : détecter l’app de pointage → vérifier position/réseau → pointer → prouver dans l’historique | Page de succès + historique |
+| [`mobile-alarm`](skills/mobile/alarm/mobile-alarm/SKILL.md) 🆕 | **Réveil en une phrase** : convertir l’heure → intent d’abord → vérifier dans Horloge | Heure, répétition et activation correctes |
 
 ## Une phrase, et c'est fait
 
@@ -201,6 +206,23 @@ skill-hub/
 3. Ajoutez `i18n/en.md` et `i18n/ru.md` (facultativement `vi.md`).
 4. `node tools/validate.mjs` doit passer.
 5. Ouvrez une PR avec la version de l'app, l'appareil et ce qui est vérifié ou non.
+
+## Déploiement en un clic
+
+| Langue | Guide |
+|---|---|
+| 🇨🇳 中文 | [deploy/zh.md](deploy/zh.md) |
+| 🇺🇸 English | [deploy/en.md](deploy/en.md) |
+| 🇷🇺 Русский | [deploy/ru.md](deploy/ru.md) |
+| 🇻🇳 Tiếng Việt | [deploy/vi.md](deploy/vi.md) |
+| 🇪🇸 Español | [deploy/es.md](deploy/es.md) |
+| 🇵🇹 Português | [deploy/pt.md](deploy/pt.md) |
+| 🇫🇷 Français | [deploy/fr.md](deploy/fr.md) |
+| 🇩🇪 Deutsch | [deploy/de.md](deploy/de.md) |
+| 🇯🇵 日本語 | [deploy/ja.md](deploy/ja.md) |
+| 🇰🇷 한국어 | [deploy/ko.md](deploy/ko.md) |
+
+Copiez le bloc dans votre langue, collez-le dans votre client IA et appuyez sur Entrée.
 
 ## Licence
 

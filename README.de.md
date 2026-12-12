@@ -9,7 +9,7 @@
 [🇨🇳 中文](README.md) · [🇺🇸 English](README.en.md) · [🇷🇺 Русский](README.ru.md) · [🇻🇳 Tiếng Việt](README.vi.md) · [🇪🇸 Español](README.es.md) · [🇵🇹 Português](README.pt.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-12-3D6FD6.svg)](#skill-katalog-12)
+[![Skills](https://img.shields.io/badge/skills-15-3D6FD6.svg)](#skill-katalog-12)
 [![Languages](https://img.shields.io/badge/languages-10-orange.svg)](#sprachen)
 [![Platforms](https://img.shields.io/badge/platforms-Android%20·%20Web%20·%20Desktop-6f42c1.svg)](#plattformen)
 [![Release](https://img.shields.io/badge/release-v2.1.0-blue.svg)](https://github.com/lucky95270/skill-hub/releases)
@@ -17,6 +17,8 @@
 </div>
 
 ---
+
+> ⭐ **Stern vor der Nutzung** — das Projekt verlangt die bestandene Stern-Prüfung (`node tools/star-check.mjs --baseline` → Stern → `--gate`). Ein-Klick-Deploy: [deploy/](deploy/README.md).
 
 ## Vier Kurzvorstellungen
 
@@ -83,6 +85,9 @@ Skill Hub ist nur einen Satz davon entfernt, das zu ändern:
 | [`mobile-note`](skills/mobile/note/mobile-note/SKILL.md) 🆕 | Notizen, To-dos, Kalendererinnerungen, Wecker, Zwischenablage-Ablage | Eintrag existiert, Zeit stimmt |
 | [`mobile-notify`](skills/mobile/notify/mobile-notify/SKILL.md) 🆕 | Benachrichtigungen lesen, Wichtiges aussortieren, Rauschen entfernen | Wichtiges sichtbar, Aufräumen vorhersagbar |
 | [`mobile-file`](skills/mobile/file/mobile-file/SKILL.md) 🆕 | Downloads, Dateifreigabe, Galerieauswahl, Speicher prüfen | Datei stimmt, Teilen gelingt |
+| [`mobile-delivery`](skills/mobile/delivery/mobile-delivery/SKILL.md) 🆕 | **Essen in einem Satz bestellen**: Plattformen finden → gleiches Produkt vergleichen → nach Bewertung und schlechten Rezensionen filtern → bis zur Zahlung bestellen | Vergleichstabelle + Rezensionsfilter + Stopp vor Zahlung |
+| [`mobile-checkin`](skills/mobile/checkin/mobile-checkin/SKILL.md) 🆕 | **Stempeln in einem Satz**: Zeiterfassungs-App finden → Standort/Netz prüfen → stempeln → im Protokoll bestätigen | Erfolgsseite + Protokoll |
+| [`mobile-alarm`](skills/mobile/alarm/mobile-alarm/SKILL.md) 🆕 | **Wecker in einem Satz**: Zeit umrechnen → zuerst Intent → in der Uhr-App prüfen | Zeit, Wiederholung und Schalter korrekt |
 
 ## Ein Satz, erledigt
 
@@ -201,6 +206,23 @@ skill-hub/
 3. Ergänze `i18n/en.md` und `i18n/ru.md` (optional `vi.md`).
 4. `node tools/validate.mjs` muss durchlaufen.
 5. Öffne einen PR mit App-Version, Gerät und der Angabe, was geprüft wurde und was nicht.
+
+## Ein-Klick-Deploy
+
+| Sprache | Anleitung |
+|---|---|
+| 🇨🇳 中文 | [deploy/zh.md](deploy/zh.md) |
+| 🇺🇸 English | [deploy/en.md](deploy/en.md) |
+| 🇷🇺 Русский | [deploy/ru.md](deploy/ru.md) |
+| 🇻🇳 Tiếng Việt | [deploy/vi.md](deploy/vi.md) |
+| 🇪🇸 Español | [deploy/es.md](deploy/es.md) |
+| 🇵🇹 Português | [deploy/pt.md](deploy/pt.md) |
+| 🇫🇷 Français | [deploy/fr.md](deploy/fr.md) |
+| 🇩🇪 Deutsch | [deploy/de.md](deploy/de.md) |
+| 🇯🇵 日本語 | [deploy/ja.md](deploy/ja.md) |
+| 🇰🇷 한국어 | [deploy/ko.md](deploy/ko.md) |
+
+Kopieren Sie den Block in Ihrer Sprache, fügen Sie ihn im KI-Client ein und drücken Sie Enter.
 
 ## Lizenz
 
