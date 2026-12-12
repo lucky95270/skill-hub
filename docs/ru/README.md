@@ -3,6 +3,8 @@
 Установка, написание и поддержка навыков.  
 Другие языки: [English](../en/README.md) · [中文](../zh/README.md)
 
+> В библиотеке **12 мобильных навыков** в 12 категориях: `mobile-goal` (оркестрация по одной фразе), `mobile-control`, `mobile-start`, `mobile-wechat`, `mobile-douyin`, `mobile-12306`, `mobile-apps`, а также общие `mobile-transfer`, `mobile-search`, `mobile-note`, `mobile-notify`, `mobile-file`. README проекта доступен на 10 языках; у каждого навыка есть `i18n/en.md`, `i18n/ru.md` и (где есть) `i18n/vi.md`.
+
 ---
 
 ## Содержание

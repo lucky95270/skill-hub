@@ -3,6 +3,8 @@
 安装、编写与维护技能的全部说明。  
 其他语言：[English](../en/README.md) · [Русский](../ru/README.md)
 
+> 技能库现包含 **12 个手机技能**、12 个分类：`mobile-goal`（一句话编排）、`mobile-control`、`mobile-start`、`mobile-wechat`、`mobile-douyin`、`mobile-12306`、`mobile-apps`，以及通用技能 `mobile-transfer`、`mobile-search`、`mobile-note`、`mobile-notify`、`mobile-file`。项目 README 支持 10 种语言；每个技能带 `i18n/en.md`、`i18n/ru.md`，部分带 `i18n/vi.md`。
+
 ---
 
 ## 目录

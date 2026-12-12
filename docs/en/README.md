@@ -3,6 +3,8 @@
 Everything about installing, authoring, and keeping skills working.  
 Other languages: [中文](../zh/README.md) · [Русский](../ru/README.md)
 
+> Skill Hub ships **12 mobile skills** across 12 categories: `mobile-goal` (one-sentence orchestration), `mobile-control`, `mobile-start`, `mobile-wechat`, `mobile-douyin`, `mobile-12306`, `mobile-apps`, plus the general skills `mobile-transfer`, `mobile-search`, `mobile-note`, `mobile-notify`, `mobile-file`. The project README is available in 10 languages; each skill carries `i18n/en.md`, `i18n/ru.md` and (where available) `i18n/vi.md`.
+
 ---
 
 ## Contents

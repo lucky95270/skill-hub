@@ -119,8 +119,9 @@ walk(ROOT, (file) => {
 })
 
 // 三语入口与平台目录
-for (const f of ['README.md', 'README.zh-CN.md', 'README.ru-RU.md',
-  'docs/en/README.md', 'docs/zh/README.md', 'docs/ru/README.md',
+for (const f of ['README.md', 'README.en.md', 'README.ru.md', 'README.vi.md',
+  'README.es.md', 'README.pt.md', 'README.fr.md', 'README.de.md', 'README.ja.md', 'README.ko.md',
+  'docs/en/README.md', 'docs/zh/README.md', 'docs/ru/README.md', 'docs/vi/README.md',
   'CONTRIBUTING.md', 'SECURITY.md', 'LICENSE']) {
   if (!fs.existsSync(path.join(ROOT, f))) errors.push(`缺 ${f}`)
 }
@@ -143,7 +144,8 @@ if (manifest && latest) {
     if (entry.platform !== skill.platform) errors.push(`manifest.json 中 ${skill.name} 的 platform 不一致`)
     if (!entry.description || !entry.description.en || !entry.description.ru) errors.push(`manifest.json 中 ${skill.name} 缺英/俄描述`)
   }
-  for (const lang of ['zh', 'en', 'ru']) {
+  const LANGS = ['zh', 'en', 'ru', 'vi', 'es', 'pt', 'fr', 'de', 'ja', 'ko']
+  for (const lang of LANGS) {
     if (!(latest.languages || []).includes(lang)) errors.push(`feed/latest.json 缺语言 ${lang}`)
   }
 }

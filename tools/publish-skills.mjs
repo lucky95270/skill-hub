@@ -83,6 +83,8 @@ function build () {
 
   const entries = skills.map((sk) => {
     const fm = frontmatter(path.join(sk.dir, 'SKILL.md'))
+    const viFile = path.join(sk.dir, 'i18n', 'vi.md')
+    const viFm = fs.existsSync(viFile) ? frontmatter(viFile) : {}
     return {
       name: sk.name,
       platform: sk.platform,
@@ -92,12 +94,14 @@ function build () {
         zh: fm.description || '',
         en: fm['description-en'] || '',
         ru: fm['description-ru'] || '',
+        vi: viFm.description || '',
       },
       actions: (fm.actions || '').replace(/^\[|\]$/g, '').split(',').map((x) => x.trim()).filter(Boolean),
       tags: (fm.tags || '').replace(/^\[|\]$/g, '').split(',').map((x) => x.trim()).filter(Boolean),
       i18n: {
         en: fs.existsSync(path.join(sk.dir, 'i18n', 'en.md')),
         ru: fs.existsSync(path.join(sk.dir, 'i18n', 'ru.md')),
+        vi: fs.existsSync(path.join(sk.dir, 'i18n', 'vi.md')),
       },
     }
   })
@@ -108,7 +112,7 @@ function build () {
     updatedAt: new Date().toISOString(),
     url: `${RELEASE}/skill-hub-${version}.tar.gz`,
     sha256,
-    languages: ['zh', 'en', 'ru'],
+    languages: ['zh', 'en', 'ru', 'vi', 'es', 'pt', 'fr', 'de', 'ja', 'ko'],
     platforms: [...new Set(skills.map((s) => s.platform))],
     count: skills.length,
     skills: entries,

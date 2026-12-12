@@ -1,214 +1,208 @@
 <div align="center">
 
-# Skill Hub
+# Skill Hub · 技能中枢
 
-### The cross-platform skill library that teaches AI agents to actually operate real apps.
+### 一句话，把手机、网页、电脑上的事办成。
 
-**Android today · Web & Desktop next · One skill = one operation.**
+**给 AI 的软件操作手册 · 一个技能 = 一个操作 · 中 · 英 · 俄 · 越 · 西 · 葡 · 法 · 德 · 日 · 韩 十种语言**
 
-[English](README.md) · [中文](README.zh-CN.md) · [Русский](README.ru-RU.md)
+[🇨🇳 中文](README.md) · [🇺🇸 English](README.en.md) · [🇷🇺 Русский](README.ru.md) · [🇻🇳 Tiếng Việt](README.vi.md) · [🇪🇸 Español](README.es.md) · [🇵🇹 Português](README.pt.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-6-3D6FD6.svg)](#-skill-catalog)
-[![Platforms](https://img.shields.io/badge/platforms-Android%20·%20Web%20·%20Desktop-6f42c1.svg)](#-platform-matrix)
-[![i18n](https://img.shields.io/badge/i18n-EN%20·%20ZH%20·%20RU-orange.svg)](docs/en/README.md)
-[![Release](https://img.shields.io/badge/release-v2.0.0-blue.svg)](https://github.com/lucky95270/skill-hub/releases)
+[![Skills](https://img.shields.io/badge/技能-12-3D6FD6.svg)](#技能目录)
+[![Languages](https://img.shields.io/badge/语言-10-orange.svg)](#十种语言)
+[![Platforms](https://img.shields.io/badge/平台-Android%20·%20Web%20·%20Desktop-6f42c1.svg)](#平台矩阵)
+[![Release](https://img.shields.io/badge/版本-v2.1.0-blue.svg)](https://github.com/lucky95270/skill-hub/releases)
 [![Validate](https://github.com/lucky95270/skill-hub/actions/workflows/validate.yml/badge.svg)](https://github.com/lucky95270/skill-hub/actions/workflows/validate.yml)
 
 </div>
 
 ---
 
-## Why Skill Hub?
+## 🌍 四国简介（点击国旗进入对应语言）
 
-AI agents are smart. They still fail at real apps — because they do not know **where the button is, what it is called, or what “done” looks like**.
+| 语言 | 简介 |
+|---|---|
+| [![中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3-中文-red)](README.md) | **Skill Hub 是给 AI 用的「软件操作手册」集合**：把手机、网页、电脑上的真实界面、按钮位置、验证标准写成 AI 能照着执行的技能。你只需说一句话，AI 负责：选技能 → 拆步骤 → 动手 → 在屏幕上验收 → 如实汇报。手机端已上线微信、抖音、铁路12306、支付宝/高德与 6 个通用技能；网页与电脑在路上。 |
+| [![English](https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%B8-English-blue)](README.en.md) | **Skill Hub is a library of operating manuals for AI agents.** It describes real screens, element names, step order, and success checks, so an agent can take one sentence and actually finish the task: pick a skill, plan, act, verify on screen, report honestly. Android is shipped (WeChat, Douyin, China Railway 12306, Alipay/Amap + 6 general skills); Web and Desktop are next. |
+| [![Русский](https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA-Русский-9cf)](README.ru.md) | **Skill Hub — это библиотека инструкций по работе с программами для ИИ-агентов.** Реальные экраны, имена элементов, порядок шагов и критерии успеха позволяют агенту по одной фразе выполнить задачу: выбрать навык, составить план, действовать, проверить на экране и честно отчитаться. Android уже поддерживается; Web и Desktop — дальше. |
+| [![Tiếng Việt](https://img.shields.io/badge/%F0%9F%87%BB%F0%9F%87%B3-Tiếng%20Việt-yellow)](README.vi.md) | **Skill Hub là thư viện “sổ tay thao tác phần mềm” dành cho AI agent.** Màn hình thật, tên phần tử, thứ tự bước và tiêu chí thành công giúp agent chỉ với một câu nói có thể chọn kỹ năng, lập kế hoạch, thao tác, kiểm tra trên màn hình và báo cáo trung thực. Android đã có; Web và Desktop sẽ tiếp theo. |
 
-Skill Hub is a library of **operating manuals for software**, written for AI agents:
+## 🗣 十种语言
 
-- **One skill = one operation.** `mobile-wechat-send`, `mobile-12306-book`, `mobile-wechat-reply` — install only what you need.
-- **Ground truth, not vibes.** Every skill ships a real screen map, element names, step-by-step flow, and a *success test* you can check on screen.
-- **Safety by design.** Money, identity, and public posting stop before the action and hand control back to a human.
-- **Multilingual.** Every skill has English and Russian summaries; the hub speaks English, Chinese, and Russian.
+按世界人口、经济体量与互联网活跃度选取，持续扩展：
 
-> Built for [DeepSeek Harness](https://github.com/lucky95270/skill-hub) and `dsh-go`, usable by any MCP-capable agent.
+| 语言 | README | 文档 |
+|---|---|---|
+| 🇨🇳 中文 | [README.md](README.md)（默认） | [docs/zh](docs/zh/README.md) |
+| 🇺🇸 English | [README.en.md](README.en.md) | [docs/en](docs/en/README.md) |
+| 🇷🇺 Русский | [README.ru.md](README.ru.md) | [docs/ru](docs/ru/README.md) |
+| 🇻🇳 Tiếng Việt | [README.vi.md](README.vi.md) | [docs/vi](docs/vi/README.md) |
+| 🇪🇸 Español | [README.es.md](README.es.md) | — |
+| 🇵🇹 Português | [README.pt.md](README.pt.md) | — |
+| 🇫🇷 Français | [README.fr.md](README.fr.md) | — |
+| 🇩🇪 Deutsch | [README.de.md](README.de.md) | — |
+| 🇯🇵 日本語 | [README.ja.md](README.ja.md) | — |
+| 🇰🇷 한국어 | [README.ko.md](README.ko.md) | — |
 
-## Platform Matrix
+> 欢迎贡献新语言：只需新增 `README.<lang>.md` 与技能的 `i18n/<lang>.md`。
 
-| Platform | Status | What it covers | Entry point |
+## 为什么是 Skill Hub
+
+AI 很聪明，但一用真实 App 就翻车——它不知道**按钮在哪、叫什么、做到什么程度算完成**。
+
+Skill Hub 用一句话解决这件事：
+
+> **把一个操作写成 AI 能照做的技能，用户就只需要说一句话。**
+
+- **以「一句话达成目的」为核心**：`mobile-goal` 负责把目标拆成计划、路由到技能、执行并验收。
+- **只写事实**：每个技能都有真实页面地图、元素名、分步流程与**屏幕上可核对的验收标准**。
+- **安全默认**：钱、身份、公开发布、对象不确定，动作前停下交还本人。
+- **十种语言**：总有一种是你和你的用户读得懂的。
+
+## 平台矩阵
+
+| 平台 | 状态 | 覆盖 | 目录 |
 |---|---|---|---|
-| **Mobile · Android** | ✅ Shipped | WeChat, Douyin, China Railway 12306, Alipay, Amap, system apps | `skills/mobile/` |
-| **Web** | 🚧 Planned | Browser automation, site logins, generic web forms | `skills/web/` |
-| **Desktop** | 🚧 Planned | Desktop apps, terminal & file workflows | `skills/desktop/` |
+| **手机 · Android** | ✅ 已上线 | 微信、抖音、铁路12306、支付宝/高德、系统能力 + 6 个通用技能 | `skills/mobile/` |
+| **网页 Web** | 🚧 规划中 | 浏览器自动化、站点登录、网页表单 | `skills/web/` |
+| **电脑 Desktop** | 🚧 规划中 | 桌面软件、终端与文件工作流 | `skills/desktop/` |
 
-Skills are named `<platform>-<app>-<action>`; adding a platform never breaks the existing layout.
+## 技能目录（12 个）
 
-## Skill Catalog
+| 技能 | 一句话能做什么 | 验收 |
+|---|---|---|
+| [`mobile-goal`](skills/mobile/goal/mobile-goal/SKILL.md) ⭐ | **一句话编排**：把目标拆成选技能→计划→执行→验收→汇报 | 计划可核对、结果有屏幕证据 |
+| [`mobile-control`](skills/mobile/control/mobile-control/SKILL.md) | 所有手机操作的总则：读屏→定位→动作→验证→恢复 | 每步屏幕状态符合预期 |
+| [`mobile-start`](skills/mobile/start/mobile-start/SKILL.md) | 7 关新手路径，从看屏幕到独立完成一件事 | 逐关通过验收 |
+| [`mobile-wechat`](skills/mobile/wechat/mobile-wechat/SKILL.md) | 核对身份、发文字/表情/图片、读未读、群聊、搜索 | 新气泡出现、输入框清空 |
+| [`mobile-douyin`](skills/mobile/douyin/mobile-douyin/SKILL.md) | 读视频数据、搜索、点赞收藏、评论区边界 | 界面状态与操作一致 |
+| [`mobile-12306`](skills/mobile/rail12306/mobile-12306/SKILL.md) | 查车次、读票价余票、购票到支付前 | 结果页数据与查询一致 |
+| [`mobile-apps`](skills/mobile/apps/mobile-apps/SKILL.md) | 支付宝（只读）、高德、设置、相机相册、系统 intent | 目标 App 内可见变化 |
+| [`mobile-transfer`](skills/mobile/transfer/mobile-transfer/SKILL.md) 🆕 | 跨 App 搬运：复制粘贴、分享面板、转发 | 目标 App 内容与源一致 |
+| [`mobile-search`](skills/mobile/search/mobile-search/SKILL.md) 🆕 | 全局搜索、App 内搜索、结果核对与汇总 | 结果可核对、命中原因清楚 |
+| [`mobile-note`](skills/mobile/note/mobile-note/SKILL.md) 🆕 | 备忘录、待办、日历提醒、闹钟、剪贴板暂存 | 条目存在、时间正确 |
+| [`mobile-notify`](skills/mobile/notify/mobile-notify/SKILL.md) 🆕 | 读通知、分拣重要项、清理噪音 | 重要类单独提示、清理可预期 |
+| [`mobile-file`](skills/mobile/file/mobile-file/SKILL.md) 🆕 | 下载目录、文件分享、相册取图、存储查看 | 文件匹配、分享成功 |
 
-| Skill | Platform | What you can do | Verify by |
-|---|---|---|---|
-| [`mobile-start`](skills/mobile/start/mobile-start/SKILL.md) | Android | 7-level beginner path: read screen → send safely → read data → confirm target → run a task → know limits | Complete each level's success test |
-| [`mobile-control`](skills/mobile/control/mobile-control/SKILL.md) | Android | The operating loop: read → locate → act → verify → recover, multi-step plans, popup matrix, sensitive-action rules | Screen elements match the expected map |
-| [`mobile-wechat`](skills/mobile/wechat/mobile-wechat/SKILL.md) | Android | Identify a chat, send text/emoji/images, read unread, groups, search, read-only Moments | New bubble appears; input cleared |
-| [`mobile-douyin`](skills/mobile/douyin/mobile-douyin/SKILL.md) | Android | Read feed/video stats, search, like/save, comment screen boundaries | UI state shows the interaction |
-| [`mobile-12306`](skills/mobile/rail12306/mobile-12306/SKILL.md) | Android | Search trains, read times/prices/seats, order flow **up to payment** | Results page data matches query |
-| [`mobile-apps`](skills/mobile/apps/mobile-apps/SKILL.md) | Android | Alipay bills (read-only), Amap, Settings, camera/gallery, system intents | Reflected in the target app |
+## 一句话就能办事（示例）
 
-Each skill also ships `i18n/en.md` and `i18n/ru.md` summaries.
+| 你说 | AI 会做 |
+|---|---|
+| 「把相册里最新那张截图发到文件传输助手」 | 取图 → 分享 → 微信 → 核对发送 → 验证气泡 |
+| 「查明天 [出发地] 到 [目的地] 的高铁，列前 5 个有票的」 | 打开 12306 → 选站选日期 → 读车次/余票/票价 |
+| 「看看今天有什么重要通知」 | 下拉通知栏 → 按 App 分组 → 只列出重要项，不点击 |
+| 「记一下：明天九点提醒我交报表」 | 用系统日程创建 → 确认时间 → 汇报 |
+| 「把下载目录最新的 PDF 发到文件传输助手」 | 文件管理 → 按时间取件 → 分享 → 验证 |
 
-## How It Works
+## 工作原理
 
 ```text
-        ┌─────────────────────────────┐
-        │  You: “Read my unread      │
-        │  WeChat chats.”            │
-        └──────────────┬──────────────┘
-                       ▼
-        ┌─────────────────────────────┐        ┌──────────────────────────┐
-        │  Agent loads a SKILL        │───────▶│  Skill: screen map,       │
-        │  (e.g. mobile-wechat)       │        │  element names, steps,    │
-        └──────────────┬──────────────┘        │  success test, boundaries │
-                       ▼                       └──────────────────────────┘
-        ┌─────────────────────────────┐
-        │  Reads the device screen    │  every action returns a fresh
-        │  (accessibility tree)       │  screen — no blind tapping
-        └──────────────┬──────────────┘
-                       ▼
-        ┌─────────────────────────────┐
-        │  Acts → verifies on screen  │
-        │  → reports what really      │
-        │    happened                 │
-        └─────────────────────────────┘
+你的一句话
+     │
+     ▼
+┌──────────────┐   路由   ┌─────────────────────────────┐
+│ mobile-goal  │ ───────▶ │ 具体技能：页面地图 / 元素名  │
+│ 拆解 + 计划   │          │ 步骤 / 验收 / 安全边界       │
+└──────┬───────┘          └─────────────────────────────┘
+       ▼
+┌──────────────┐   每个动作后返回新屏幕
+│ 读屏（无障碍）│   不盲点、不猜
+└──────┬───────┘
+       ▼
+┌──────────────┐
+│ 执行 → 验证  │ ──▶ 成功：给屏幕证据
+│ → 汇报/交还  │ ──▶ 失败：说清卡点
+└──────────────┘
 ```
 
-No computer vision required, no root, no screen recording. Skills describe the UI as text, which is exactly what a screen reader sees.
+不需要视觉模型、不需要 Root、不需要录屏。技能把界面写成文字，正好是读屏器看到的内容。
 
-## Quick Start
-
-### 1) Install as a skill pack
+## 快速开始
 
 ```bash
 git clone https://github.com/lucky95270/skill-hub.git
 cd skill-hub
 
-node tools/install.mjs install     # installs to ~/.dsh/skills
-node tools/install.mjs check       # { current, latest, newer }
-node tools/install.mjs update      # download → sha256 verify → replace
+node tools/install.mjs install     # 安装到 ~/.dsh/skills
+node tools/install.mjs check       # 查看是否有新版
+node tools/install.mjs update      # 下载 → sha256 校验 → 覆盖
 node tools/install.mjs list
 ```
 
-### 2) Or update through dsh-go
+**dsh-go 用户**：打开「操控台 → 技能包 → 检查更新」，读取同一发布源。
 
-If you use the `dsh-go` Android app with the **Local Phone Deck** plugin: open **Phone Deck → Skill Pack → Check for updates**. The plugin reads the same release feed.
-
-### 3) Or copy manually
+**手动**：
 
 ```bash
 mkdir -p ~/.dsh/skills
+cp -r skills/mobile/goal/mobile-goal ~/.dsh/skills/
 cp -r skills/mobile/wechat/mobile-wechat ~/.dsh/skills/
-cp -r skills/mobile/rail12306/mobile-12306 ~/.dsh/skills/
 ```
 
-Then ask your agent: *“Load mobile-wechat and read my unread chats.”*
+安装后直接说目标即可：*「加载 mobile-goal，帮我把这条链接发到文件传输助手」*。
 
-## What a Skill Looks Like
+## 自动更新
 
-Every skill follows the same contract, so agents behave predictably:
-
-| Section | Purpose |
-|---|---|
-| Frontmatter | `name`, `description`, `whenToUse`, plus `description-en`, `description-ru`, `platform`, `app`, `actions`, `tags` |
-| Screen map | Pages, titles, element names, package ids |
-| Core workflow | Numbered steps with the exact element to touch |
-| Success test | How to prove the operation really happened |
-| Failure recovery | Backstack, black screens, popups, keyboard traps |
-| Safety boundaries | What stops and goes back to the human |
-| Related skills | Cross-links to the next operation |
-
-Read the authoring guide: [docs/en/README.md#authoring](docs/en/README.md#authoring-a-skill).
-
-## Auto-Update Feed
+发布源：`https://github.com/lucky95270/skill-hub/releases/latest/download/latest.json`
 
 ```json
 {
   "name": "skill-hub",
-  "version": "2.0.0",
-  "url": "https://github.com/lucky95270/skill-hub/releases/latest/download/skill-hub-2.0.0.tar.gz",
-  "sha256": "…",
-  "skills": ["mobile-start", "mobile-control", "mobile-wechat", "…"]
+  "version": "2.1.0",
+  "languages": ["zh", "en", "ru", "vi", "es", "pt", "fr", "de", "ja", "ko"],
+  "url": "https://github.com/lucky95270/skill-hub/releases/latest/download/skill-hub-2.1.0.tar.gz",
+  "sha256": "…"
 }
 ```
 
-Feed: `https://github.com/lucky95270/skill-hub/releases/latest/download/latest.json`
+> 请使用 Release 资产，不要用 raw 链接——raw.githubusercontent.com 有 CDN 缓存。
 
-> Use the **release asset**, not the raw file — raw.githubusercontent.com is CDN-cached and can serve stale versions.
+## 安全原则
 
-## Safety Principles
-
-| Area | Rule |
+| 场景 | 规则 |
 |---|---|
-| 💳 Money | Payments, transfers, red packets, top-ups: human only |
-| 🔐 Identity | Logins, SMS codes, ID verification: human only |
-| 📣 Public content | Moments, comments, video posts, live streams: draft first, human approves |
-| 🎯 Ambiguous target | Same-name contacts, groups, unclear screens: stop and ask |
-| 📖 Default | Read-only first; write only after the target is confirmed |
+| 💳 资金 | 支付、转账、红包、充值：本人操作 |
+| 🔐 身份 | 登录、验证码、实名：本人操作 |
+| 📣 公开内容 | 朋友圈、评论、发布视频、直播：先草稿，本人确认 |
+| 🎯 对象不确定 | 同名联系人、群聊、看不清：停下先问 |
+| 🗑 不可逆 | 删除、改设置、退票、撤单：先说明影响 |
 
-Full policy: [docs/en/README.md#safety](docs/en/README.md#safety).
-
-## Repository Layout
+## 仓库结构
 
 ```text
 skill-hub/
 ├── skills/
-│   ├── mobile/                 # Android (shipped)
-│   │   ├── start/mobile-start/
-│   │   ├── control/mobile-control/
-│   │   ├── wechat/mobile-wechat/
-│   │   ├── douyin/mobile-douyin/
-│   │   ├── rail12306/mobile-12306/
-│   │   └── apps/mobile-apps/
-│   ├── web/                    # Web (planned)
-│   └── desktop/                # Desktop (planned)
-├── docs/
-│   ├── en/README.md            # handbook (install, authoring, safety, roadmap)
-│   ├── zh/README.md
-│   └── ru/README.md
-├── feed/                       # release feed + archives
-├── tools/
-│   ├── install.mjs             # install / update / list
-│   ├── publish-skills.mjs      # build feed + archive
-│   └── validate.mjs            # structure + privacy scan
-└── .github/workflows/          # validate · release · weekly
+│   ├── mobile/                    # 手机（已上线，12 个技能）
+│   │   ├── goal/mobile-goal/      # 一句话编排（核心）
+│   │   ├── control/ start/ wechat/ douyin/ rail12306/ apps/
+│   │   └── transfer/ search/ note/ notify/ file/   # 通用技能
+│   ├── web/                       # 网页（规划中）
+│   └── desktop/                   # 电脑（规划中）
+├── docs/{zh,en,ru,vi}/README.md   # 手册
+├── README.md + README.<lang>.md   # 10 种语言入口
+├── feed/  tools/  .github/
 ```
 
-## Roadmap
+## 路线图
 
-- [ ] `mobile-12306-book` — 12306 ticketing: pick train → seat → passengers → submit order (payment stays human)
-- [ ] `mobile-12306-grab` — ticket grabbing: poll seats, waitlist strategy, sale-time alerts
-- [ ] `mobile-wechat-reply` — rule-based auto-reply with allowlist and a human confirmation switch
-- [ ] `mobile-wechat-send` / `mobile-wechat-read` — split send and read into independent skills
-- [ ] `web-*` — browser automation and site skills
-- [ ] `desktop-*` — desktop app, terminal, and cross-device workflows
+- [x] `mobile-goal` 一句话任务编排（核心）
+- [x] 6 个通用技能：transfer / search / note / notify / file
+- [ ] `mobile-12306-book` 12306 购票（到支付前）
+- [ ] `mobile-12306-grab` 12306 抢票（余票轮询/候补）
+- [ ] `mobile-wechat-reply` 微信自动回复（白名单 + 人工确认）
+- [ ] `web-*` 网页技能：浏览器自动化、站点操作
+- [ ] `desktop-*` 电脑技能：桌面软件、终端、跨设备
+- [ ] 更多语言（印地语、阿拉伯语、印尼语候选）
 
-Vote or propose: [open an issue](https://github.com/lucky95270/skill-hub/issues/new?template=skill-request.yml).
+## 参与贡献
 
-## Contributing
+1. 阅读[写作指南](docs/zh/README.md#编写技能)；
+2. 新建 `skills/<平台>/<应用>/<平台>-<应用>-<操作>/SKILL.md`；
+3. 补 `i18n/en.md`、`i18n/ru.md`（可选 `vi.md`）；
+4. `node tools/validate.mjs` 必须通过；
+5. 提交 PR，说明 App 版本、设备、已验证/未验证内容。
 
-We welcome skills for new apps, new platforms, and new languages.
+## 许可证
 
-1. Read the [authoring guide](docs/en/README.md#authoring-a-skill).
-2. Create `skills/<platform>/<app>/<platform>-<app>-<action>/SKILL.md`.
-3. Add `i18n/en.md` and `i18n/ru.md`.
-4. Run `node tools/validate.mjs` — structure and privacy checks must pass.
-5. Open a pull request.
-
-## Languages / Языки / 语言
-
-- **English** (this file) — [docs/en](docs/en/README.md)
-- **中文** — [README.zh-CN.md](README.zh-CN.md) · [docs/zh](docs/zh/README.md)
-- **Русский** — [README.ru-RU.md](README.ru-RU.md) · [docs/ru](docs/ru/README.md)
-
-Translations of individual skills live in each skill's `i18n/` folder. We are actively looking for maintainers for more languages.
-
-## License
-
-MIT © 2026 lucky95270 — see [LICENSE](LICENSE).
+MIT © 2026 lucky95270 — 见 [LICENSE](LICENSE)。

@@ -12,6 +12,7 @@ Thanks for helping make AI agents actually usable with real software.
 | Better failure recovery | exact back-stack steps for a black screen |
 | A translation | `i18n/*.md` in a new language |
 | Tooling | installer, validator, CI improvements |
+| A new language | `README.<lang>.md`, `docs/<lang>/README.md`, skill `i18n/<lang>.md` |
 
 We review for **accuracy first, coverage second**. A precise skill for one screen beats a vague skill for ten.
 
@@ -45,7 +46,8 @@ node tools/publish-skills.mjs --version 0.0.0   # optional: check feed builds
 
 ## Translations
 
-Translations live next to the skill (`i18n/<lang>.md`) and in `docs/<lang>/`. Keep the same headings so the validator can check them. Machine translation is acceptable only after a human review pass.
+Translations live next to the skill (`i18n/<lang>.md`) and in `docs/<lang>/`.
+The project supports **10 languages**: Chinese (default), English, Russian, Vietnamese, Spanish, Portuguese, French, German, Japanese, Korean. Keep the same headings so the validator can check them. Keep the same headings so the validator can check them. Machine translation is acceptable only after a human review pass.
 
 ## Commit style
 

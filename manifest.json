@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0",
-  "updatedAt": "2026-12-12T07:09:27.500Z",
+  "version": "2.1.0",
+  "updatedAt": "2026-12-12T07:32:42.213Z",
   "skills": [
     {
       "name": "mobile-12306",
@@ -10,7 +10,8 @@
       "description": {
         "zh": "铁路12306精准操控完整手册：首页查询卡片、选站/日期/筛选、车次与票价余票读法、订单页、买票到提交订单前、改签退票候补的边界，以及车次数字空格等常见坑。适配 Android 14+ / dsh-go 1.8.x（示例）。",
         "en": "China Railway 12306 runbook: home query card, station/date/filter selection, reading train times, prices and seat availability, order pages, and buying tickets up to (but not including) payment.",
-        "ru": "Руководство по China Railway 12306: карточка поиска, выбор станций, даты и фильтров, чтение времени, цен и мест, страницы заказов и покупка билетов до оплаты."
+        "ru": "Руководство по China Railway 12306: карточка поиска, выбор станций, даты и фильтров, чтение времени, цен и мест, страницы заказов и покупка билетов до оплаты.",
+        "vi": "Sổ tay đầy đủ để điều khiển ứng dụng đường sắt 12306 — thẻ tìm kiếm ở trang chủ, chọn ga và ngày, đọc thẻ chuyến tàu với giờ, thời gian chạy, tình trạng chỗ và giá, mục đơn hàng, mua vé đến bước gửi đi, và ranh giới quanh đổi vé, hoàn vé và danh sách chờ. Viết cho Android 14+ với dsh-go 1.8.x làm môi trường tham chiếu."
       },
       "actions": [
         "query",
@@ -24,7 +25,8 @@
       ],
       "i18n": {
         "en": true,
-        "ru": true
+        "ru": true,
+        "vi": true
       },
       "path": "skills/mobile/rail12306/mobile-12306"
     },
@@ -36,7 +38,8 @@
       "description": {
         "zh": "支付宝、高德地图、系统设置、相机/相册、日历/闹钟/短信/分享/剪贴板等系统能力的手机操控手册：入口、只读读法、系统 intent 优先、隐私与支付边界。适配 Android 14+ / dsh-go 1.8.x（示例）。",
         "en": "Other Android apps and system capabilities: Alipay bills (read-only), Amap navigation, Settings, camera and gallery, and system intents for alarms, calls, SMS drafts, sharing and navigation.",
-        "ru": "Другие приложения Android и системные возможности: Alipay (только чтение), Amap, настройки, камера и галерея, системные intent для будильника, звонков, SMS-черновиков, обмена и навигации."
+        "ru": "Другие приложения Android и системные возможности: Alipay (только чтение), Amap, настройки, камера и галерея, системные intent для будильника, звонков, SMS-черновиков, обмена и навигации.",
+        "vi": "Sổ tay cho các ứng dụng còn lại và năng lực hệ thống trên điện thoại — Alipay, Amap, cài đặt hệ thống, camera và thư viện ảnh, cùng báo thức, hẹn giờ, lịch, gọi điện, nháp SMS, chia sẻ, chỉ đường và clipboard. Nội dung gồm lối vào, công thức chỉ đọc, phím tắt ưu tiên intent và ranh giới về quyền riêng tư, thanh toán. Viết cho Android 14+ với dsh-go 1.8.x làm môi trường tham chiếu."
       },
       "actions": [
         "read",
@@ -51,7 +54,8 @@
       ],
       "i18n": {
         "en": true,
-        "ru": true
+        "ru": true,
+        "vi": true
       },
       "path": "skills/mobile/apps/mobile-apps"
     },
@@ -63,7 +67,8 @@
       "description": {
         "zh": "手机精准操控总则与本机档案：读屏→定位→动作→验证→退出的完整闭环、run 多步计划模板、弹窗与异常恢复矩阵、敏感操作边界、系统 intent 快捷、以及扩展命令库的方法。适配 Android 14+ / dsh-go 1.8.x（示例）。",
         "en": "Core operating loop for Android phone control: read the screen, locate an element, act, verify, recover; multi-step plans, popup and failure matrices, sensitive-action rules and system intents.",
-        "ru": "Базовый цикл управления Android: чтение экрана, поиск элемента, действие, проверка, восстановление; планы из нескольких шагов, матрицы попапов и сбоев, правила чувствительных действий и системные intent."
+        "ru": "Базовый цикл управления Android: чтение экрана, поиск элемента, действие, проверка, восстановление; планы из нескольких шагов, матрицы попапов и сбоев, правила чувствительных действий и системные intent.",
+        "vi": "Sổ tay vận hành tổng quát để điều khiển điện thoại chính xác — vòng lặp đọc, nhận diện, định vị, thao tác, xác minh, thoát; kế hoạch nhiều bước dạng run; ma trận xử lý hộp thoại bật lên và khôi phục; quy tắc cho hành động nhạy cảm; phím tắt intent và cách mở rộng thư viện lệnh. Viết cho Android 14+ với dsh-go 1.8.x làm môi trường tham chiếu."
       },
       "actions": [
         "read",
@@ -79,7 +84,8 @@
       ],
       "i18n": {
         "en": true,
-        "ru": true
+        "ru": true,
+        "vi": true
       },
       "path": "skills/mobile/control/mobile-control"
     },
@@ -91,7 +97,8 @@
       "description": {
         "zh": "抖音精准操控完整手册：首页/推荐流/搜索/视频页/评论区的页面地图，视频数据读法，点赞收藏流程，黑屏与键盘坑的恢复矩阵，以及评论、关注、发布、直播打赏等敏感边界。适配 Android 14+ / dsh-go 1.8.x（示例）。",
         "en": "Douyin runbook: home and feed, search, video page and comments screen maps, video stats reading, like and save flows, black-screen recovery, and boundaries for comments, follows, posts and gifts.",
-        "ru": "Руководство по Douyin: карта ленты, поиска, страницы видео и комментариев, чтение статистики, лайки и сохранения, восстановление после чёрного экрана и границы для комментариев, подписок, публикаций и подарков."
+        "ru": "Руководство по Douyin: карта ленты, поиска, страницы видео и комментариев, чтение статистики, лайки и сохранения, восстановление после чёрного экрана и границы для комментариев, подписок, публикаций и подарков.",
+        "vi": "Sổ tay đầy đủ để điều khiển Douyin bằng các bước chính xác — bản đồ trang video, trang chủ, tìm kiếm và bình luận; cách đọc dữ liệu của một video; quy trình thích và lưu; khôi phục khi màn hình đen hoặc bị bàn phím chặn; và ranh giới quanh bình luận, theo dõi, đăng tải và quà tặng livestream. Viết cho Android 14+ với dsh-go 1.8.x làm môi trường tham chiếu."
       },
       "actions": [
         "read",
@@ -106,9 +113,158 @@
       ],
       "i18n": {
         "en": true,
-        "ru": true
+        "ru": true,
+        "vi": true
       },
       "path": "skills/mobile/douyin/mobile-douyin"
+    },
+    {
+      "name": "mobile-file",
+      "platform": "mobile",
+      "category": "mobile/file",
+      "app": "system",
+      "description": {
+        "zh": "文件与下载：下载目录、文件分享、相册取图、存储查看与清理建议，只读优先，删除必须确认。",
+        "en": "Files and downloads: browse the download folder, share files, pick photos from the gallery, inspect storage, and suggest cleanup.",
+        "ru": "Файлы и загрузки: папка загрузок, отправка файлов, выбор фото из галереи, проверка хранилища и советы по очистке.",
+        "vi": "Tệp và tải xuống, gồm thư mục tải về, chia sẻ tệp, chọn ảnh từ thư viện, xem dung lượng lưu trữ và gợi ý dọn dẹp. Tìm đúng thư mục và xác nhận đúng người nhận quan trọng hơn tốc độ, và mọi thao tác xóa đều được xác nhận từng mục."
+      },
+      "actions": [
+        "browse",
+        "share",
+        "pick",
+        "inspect"
+      ],
+      "tags": [
+        "files",
+        "download",
+        "gallery",
+        "storage"
+      ],
+      "i18n": {
+        "en": true,
+        "ru": true,
+        "vi": true
+      },
+      "path": "skills/mobile/file/mobile-file"
+    },
+    {
+      "name": "mobile-goal",
+      "platform": "mobile",
+      "category": "mobile/goal",
+      "app": "goal",
+      "description": {
+        "zh": "一句话目标编排：把用户的一句自然语言目标拆成「选技能 → 生成计划 → 执行 → 验收 → 汇报」，并自动决定哪些步骤交还用户。这是技能库的核心入口。",
+        "en": "Goal orchestration for one-sentence tasks: turn a natural-language goal into skill selection, a step plan, execution, verification and a report, deciding which steps must be handed back to the human.",
+        "ru": "Оркестрация цели по одной фразе: выбор навыка, план шагов, выполнение, проверка и отчёт; определяет, какие шаги вернуть человеку.",
+        "vi": "Điều phối mục tiêu từ một câu nói. Kỹ năng biến một yêu cầu thường ngày thành việc chọn kỹ năng, lập kế hoạch ngắn, thực hiện có kiểm tra màn hình, nghiệm thu và báo cáo kèm điểm bàn giao rõ ràng."
+      },
+      "actions": [
+        "route",
+        "plan",
+        "execute",
+        "verify"
+      ],
+      "tags": [
+        "goal",
+        "orchestration",
+        "one-sentence",
+        "core"
+      ],
+      "i18n": {
+        "en": true,
+        "ru": true,
+        "vi": true
+      },
+      "path": "skills/mobile/goal/mobile-goal"
+    },
+    {
+      "name": "mobile-note",
+      "platform": "mobile",
+      "category": "mobile/note",
+      "app": "system",
+      "description": {
+        "zh": "记录与提醒：备忘录/便签、剪贴板暂存、日历提醒、闹钟与待办，把「记一下」「到点提醒我」变成可核对的条目。",
+        "en": "Capture and remind: notes, clipboard staging, calendar reminders, alarms and to-dos, verified as real entries.",
+        "ru": "Заметки и напоминания: заметки, буфер обмена, календарь, будильники и задачи с проверкой создания.",
+        "vi": "Ghi chép và nhắc nhở, gồm ghi chú, giữ tạm trong bộ nhớ tạm, mục lịch, báo thức và việc cần làm. Mọi mục đều được xác nhận là có thật trong ứng dụng, với ngày giờ cụ thể thay cho chữ tương đối mơ hồ."
+      },
+      "actions": [
+        "note",
+        "todo",
+        "remind",
+        "alarm"
+      ],
+      "tags": [
+        "notes",
+        "todo",
+        "calendar",
+        "reminder"
+      ],
+      "i18n": {
+        "en": true,
+        "ru": true,
+        "vi": true
+      },
+      "path": "skills/mobile/note/mobile-note"
+    },
+    {
+      "name": "mobile-notify",
+      "platform": "mobile",
+      "category": "mobile/notify",
+      "app": "system",
+      "description": {
+        "zh": "通知与未读管理：读通知栏、按 App 分组、清除已读、识别重要提醒，只读优先，不误清重要消息。",
+        "en": "Notifications and unread triage: read the shade, group by app, clear noise, surface important alerts, read-only first.",
+        "ru": "Уведомления и непрочитанное: чтение шторки, группировка по приложениям, очистка шума и важные оповещения.",
+        "vi": "Thông báo và phân loại chưa đọc, gồm đọc thanh thông báo, gom theo ứng dụng và làm nổi những cảnh báo quan trọng trước khi dọn. Đọc trước, chỉ dọn khi có yêu cầu rõ ràng và nói rõ sẽ mất gì."
+      },
+      "actions": [
+        "read",
+        "triage",
+        "clear"
+      ],
+      "tags": [
+        "notifications",
+        "unread",
+        "triage"
+      ],
+      "i18n": {
+        "en": true,
+        "ru": true,
+        "vi": true
+      },
+      "path": "skills/mobile/notify/mobile-notify"
+    },
+    {
+      "name": "mobile-search",
+      "platform": "mobile",
+      "category": "mobile/search",
+      "app": "system",
+      "description": {
+        "zh": "搜索与找东西：设备全局搜索、各 App 内搜索、结果核对与信息汇总，把「帮我找 X」变成可验收的结果列表。",
+        "en": "Search and find: device-wide search, in-app search, result verification, and summarizing findings into a verifiable list.",
+        "ru": "Поиск и нахождение: глобальный поиск по устройству, поиск внутри приложений, проверка результатов и сводка.",
+        "vi": "Tìm kiếm và tìm đồ trên điện thoại qua tìm kiếm toàn máy và tìm trong từng ứng dụng, có đối chiếu kết quả trước khi mở. Kết quả là một danh sách ngắn kiểm chứng được, ghi rõ nguồn từng mục."
+      },
+      "actions": [
+        "search",
+        "filter",
+        "verify",
+        "summarize"
+      ],
+      "tags": [
+        "search",
+        "find",
+        "information",
+        "cross-app"
+      ],
+      "i18n": {
+        "en": true,
+        "ru": true,
+        "vi": true
+      },
+      "path": "skills/mobile/search/mobile-search"
     },
     {
       "name": "mobile-start",
@@ -118,7 +274,8 @@
       "description": {
         "zh": "从零开始的手机操控学习路径：0 基础 → 会读屏 → 会发消息 → 会读懂 → 会核对 → 会干活 → 懂安全。每关有目标、原理、四步做法和验收标准，通过验收再进下一关。",
         "en": "A seven-level beginner path for phone control: read the screen, send a message safely, read data, confirm the target, run a task, learn the limits. Each level ends with a success test.",
-        "ru": "Семь уровней для новичка: читать экран, безопасно отправить сообщение, прочитать данные, подтвердить адресата, выполнить задачу и узнать границы. Каждый уровень заканчивается проверкой."
+        "ru": "Семь уровней для новичка: читать экран, безопасно отправить сообщение, прочитать данные, подтвердить адресата, выполнить задачу и узнать границы. Каждый уровень заканчивается проверкой.",
+        "vi": "Lộ trình học từng bước để điều khiển điện thoại bằng trợ lý AI, từ lần đầu đọc màn hình đến hoàn thành một tác vụ thật và biết khi nào phải dừng. Mỗi cấp gắn một mục tiêu với bài thực hành và tiêu chí đạt rõ ràng."
       },
       "actions": [
         "learn",
@@ -132,9 +289,40 @@
       ],
       "i18n": {
         "en": true,
-        "ru": true
+        "ru": true,
+        "vi": true
       },
       "path": "skills/mobile/start/mobile-start"
+    },
+    {
+      "name": "mobile-transfer",
+      "platform": "mobile",
+      "category": "mobile/transfer",
+      "app": "system",
+      "description": {
+        "zh": "跨 App 搬运信息：复制/粘贴、系统分享面板、转发到其他 App、剪贴板读写与校验，把 A 应用里的内容一句话搬到 B 应用。",
+        "en": "Move content between apps: copy and paste, the system share sheet, forwarding, and clipboard read/write with verification.",
+        "ru": "Перенос контента между приложениями: копирование и вставка, системное меню «Поделиться», пересылка и проверка буфера обмена.",
+        "vi": "Chuyển nội dung giữa các ứng dụng bằng sao chép và dán, bảng chia sẻ của hệ thống, chuyển tiếp và đọc ghi bộ nhớ tạm. Nội dung nguồn được kiểm trước và người nhận được xác nhận trước khi gửi, nên không rơi nhầm chỗ."
+      },
+      "actions": [
+        "copy",
+        "paste",
+        "share",
+        "forward"
+      ],
+      "tags": [
+        "clipboard",
+        "share",
+        "transfer",
+        "cross-app"
+      ],
+      "i18n": {
+        "en": true,
+        "ru": true,
+        "vi": true
+      },
+      "path": "skills/mobile/transfer/mobile-transfer"
     },
     {
       "name": "mobile-wechat",
@@ -144,7 +332,8 @@
       "description": {
         "zh": "微信精准操控完整手册：页面地图、身份核对（含标题乱码时的替代路径）、发文字/表情/图片、读未读与聊天记录、群聊与搜索、朋友圈与支付等敏感边界、失败恢复矩阵。适配 Android 14+ / dsh-go 1.8.x（示例）。",
         "en": "Complete WeChat runbook: screen map, identity checks (including garbled chat titles), send text/emoji/photos, read unread and history, groups, search, read-only Moments, and failure recovery.",
-        "ru": "Полное руководство по WeChat: карта экранов, проверка собеседника (включая искажённые заголовки), отправка текста, стикеров и фото, чтение непрочитанного, группы, поиск, лента только для чтения и восстановление после сбоев."
+        "ru": "Полное руководство по WeChat: карта экранов, проверка собеседника (включая искажённые заголовки), отправка текста, стикеров и фото, чтение непрочитанного, группы, поиск, лента только для чтения и восстановление после сбоев.",
+        "vi": "Sổ tay đầy đủ để điều khiển WeChat bằng các bước chính xác có kiểm chứng — bản đồ màn hình, cách xác minh danh tính khi tiêu đề bị lỗi phông, gửi tin nhắn văn bản, nhãn dán và ảnh, đọc hội thoại và số chưa đọc, nhóm và tìm kiếm, cùng chế độ chỉ đọc cho Moments và ranh giới quanh thanh toán. Viết cho Android 14+ với dsh-go 1.8.x làm môi trường tham chiếu."
       },
       "actions": [
         "read",
@@ -159,7 +348,8 @@
       ],
       "i18n": {
         "en": true,
-        "ru": true
+        "ru": true,
+        "vi": true
       },
       "path": "skills/mobile/wechat/mobile-wechat"
     }
