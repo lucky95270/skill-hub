@@ -28,20 +28,26 @@ const readJson = (file, fallback) => {
 const writeJson = (file, value) => fs.writeFileSync(file, JSON.stringify(value, null, 2) + '\n')
 
 function collect () {
+  const root = path.join(ROOT, 'skills')
   const found = []
-  const walk = (dir) => {
+  const scan = (dir) => {
     for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
       if (!entry.isDirectory()) continue
       const full = path.join(dir, entry.name)
-      if (entry.name.startsWith('mobile-') && fs.existsSync(path.join(full, 'SKILL.md'))) {
-        const rel = path.relative(path.join(ROOT, 'skills'), full).split(path.sep)
-        found.push({ name: entry.name, dir: full, category: rel.slice(0, -1).join('/') })
+      if (fs.existsSync(path.join(full, 'SKILL.md'))) {
+        const rel = path.relative(root, full).split(path.sep)
+        found.push({
+          name: entry.name,
+          dir: full,
+          platform: rel[0],
+          category: rel.slice(0, -1).join('/'),
+        })
       } else {
-        walk(full)
+        scan(full)
       }
     }
   }
-  walk(path.join(ROOT, 'skills'))
+  scan(root)
   return found.sort((a, b) => a.name.localeCompare(b.name))
 }
 
@@ -75,6 +81,26 @@ function build () {
   const buf = fs.readFileSync(archive)
   const sha256 = crypto.createHash('sha256').update(buf).digest('hex')
 
+  const entries = skills.map((sk) => {
+    const fm = frontmatter(path.join(sk.dir, 'SKILL.md'))
+    return {
+      name: sk.name,
+      platform: sk.platform,
+      category: sk.category,
+      app: fm.app || '',
+      description: {
+        zh: fm.description || '',
+        en: fm['description-en'] || '',
+        ru: fm['description-ru'] || '',
+      },
+      actions: (fm.actions || '').replace(/^\[|\]$/g, '').split(',').map((x) => x.trim()).filter(Boolean),
+      tags: (fm.tags || '').replace(/^\[|\]$/g, '').split(',').map((x) => x.trim()).filter(Boolean),
+      i18n: {
+        en: fs.existsSync(path.join(sk.dir, 'i18n', 'en.md')),
+        ru: fs.existsSync(path.join(sk.dir, 'i18n', 'ru.md')),
+      },
+    }
+  })
   const manifest = {
     name: 'skill-hub',
     version,
@@ -82,7 +108,10 @@ function build () {
     updatedAt: new Date().toISOString(),
     url: `${RELEASE}/skill-hub-${version}.tar.gz`,
     sha256,
-    skills: skills.map((s) => s.name),
+    languages: ['zh', 'en', 'ru'],
+    platforms: [...new Set(skills.map((s) => s.platform))],
+    count: skills.length,
+    skills: entries,
   }
   writeJson(path.join(FEED, 'latest.json'), manifest)
 
@@ -91,7 +120,17 @@ function build () {
     ...repoManifest,
     version,
     updatedAt: manifest.updatedAt,
-    skills: skills.map((s) => ({ name: s.name, category: s.category, path: `skills/${s.category}/${s.name}` })),
+    skills: entries.map((e) => ({
+      name: e.name,
+      platform: e.platform,
+      category: e.category,
+      app: e.app,
+      description: e.description,
+      actions: e.actions,
+      tags: e.tags,
+      i18n: e.i18n,
+      path: `skills/${e.category}/${e.name}`,
+    })),
   })
   return { archive, manifest }
 }
@@ -116,7 +155,7 @@ function check () {
     console.error(errors.join('\n'))
     process.exit(1)
   }
-  console.log(`feed OK：v${latest.version}，${latest.skills.length} 个技能`)
+  console.log(`feed OK：v${latest.version}，${(latest.skills || []).length} 个技能`)
 }
 
 if (flag('--check')) {

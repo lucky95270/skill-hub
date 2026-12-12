@@ -1,9 +1,11 @@
-# 从零开始
+# 从零开始 / Getting started / С чего начать
 
-新手入口：先学会看、再学会说、最后学会干活。
+**中文**：7 关学习路径：准备 → 读屏 → 安全发送 → 读懂数据 → 核对对象 → 完成一件事 → 安全边界。
+**English**: A seven-level path: fundamentals → read the screen → send safely → read data → confirm the target → run a task → safety boundaries.
+**Русский**: Семь уровней: основы → чтение экрана → безопасная отправка → чтение данных → подтверждение адресата → задача → границы безопасности.
 
-本目录下的技能包：
+本目录技能 / Skills in this folder / Навыки:
 
-- `mobile-start`：7 关学习路径（准备 → 读屏 → 发消息 → 读懂 → 核对 → 干活 → 安全）
+- `mobile-start`
 
-建议顺序：`mobile-start` → `mobile-control` → 对应 App 技能（`mobile-wechat` / `mobile-douyin` / `mobile-12306` / `mobile-apps`）。
+返回 / Back: [README](../../../README.md) · [docs/zh](../../../docs/zh/README.md) · [docs/en](../../../docs/en/README.md) · [docs/ru](../../../docs/ru/README.md)

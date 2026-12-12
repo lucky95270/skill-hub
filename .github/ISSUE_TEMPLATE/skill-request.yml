@@ -1,0 +1,52 @@
+name: Skill request
+description: Request a new skill (a specific operation for an app or platform)
+title: "[skill] "
+labels: ["skill-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! A good request names **one operation**, not a whole app.
+        Example: "send a sticker in WeChat" → `mobile-wechat-sticker`, not "WeChat support".
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Mobile (Android)
+        - Web
+        - Desktop
+        - Other / not sure
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: App or site
+      placeholder: "WeChat / 12306 / a website"
+    validations:
+      required: true
+  - type: textarea
+    id: operation
+    attributes:
+      label: The exact operation
+      description: What should the agent be able to do, start to finish?
+      placeholder: "Open a chat with a confirmed contact, attach one sticker from favorites, send it, and verify it was delivered."
+    validations:
+      required: true
+  - type: textarea
+    id: success
+    attributes:
+      label: How do we know it worked?
+      description: What is visible on screen when it succeeds?
+    validations:
+      required: true
+  - type: textarea
+    id: boundaries
+    attributes:
+      label: What must stop and ask the human?
+      placeholder: "Payment, login, public comments, unknown recipient…"
+  - type: input
+    id: environment
+    attributes:
+      label: App version / OS / device (optional)

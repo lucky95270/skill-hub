@@ -1,16 +1,174 @@
 {
   "name": "skill-hub",
-  "version": "1.3.1",
-  "notes": "项目更名 skill-hub：技能中枢，覆盖手机/网页/电脑",
-  "updatedAt": "2026-12-12T06:53:15.712Z",
-  "url": "https://github.com/lucky95270/skill-hub/releases/latest/download/skill-hub-1.3.1.tar.gz",
-  "sha256": "7cadcc9be0ac91edf58a1f876a27cd4475b4167114b9f598eb4de3af69ddddd9",
+  "version": "2.0.0",
+  "notes": "2.0.0：三语（中/英/俄）完整支持，统一技能结构（适用范围/核心流程/验收标准/安全边界/关联技能），多平台架构（mobile/web/desktop），i18n 摘要，README 与文档全面重写，新增贡献指南、安全策略与 Issue/PR 模板",
+  "updatedAt": "2026-12-12T07:09:27.500Z",
+  "url": "https://github.com/lucky95270/skill-hub/releases/latest/download/skill-hub-2.0.0.tar.gz",
+  "sha256": "7ab981003d6119cfe18a2b91e3dea59020310145a664959ef2a3bdc85c6aa7e1",
+  "languages": [
+    "zh",
+    "en",
+    "ru"
+  ],
+  "platforms": [
+    "mobile"
+  ],
+  "count": 6,
   "skills": [
-    "mobile-12306",
-    "mobile-apps",
-    "mobile-control",
-    "mobile-douyin",
-    "mobile-start",
-    "mobile-wechat"
+    {
+      "name": "mobile-12306",
+      "platform": "mobile",
+      "category": "mobile/rail12306",
+      "app": "rail12306",
+      "description": {
+        "zh": "铁路12306精准操控完整手册：首页查询卡片、选站/日期/筛选、车次与票价余票读法、订单页、买票到提交订单前、改签退票候补的边界，以及车次数字空格等常见坑。适配 Android 14+ / dsh-go 1.8.x（示例）。",
+        "en": "China Railway 12306 runbook: home query card, station/date/filter selection, reading train times, prices and seat availability, order pages, and buying tickets up to (but not including) payment.",
+        "ru": "Руководство по China Railway 12306: карточка поиска, выбор станций, даты и фильтров, чтение времени, цен и мест, страницы заказов и покупка билетов до оплаты."
+      },
+      "actions": [
+        "query",
+        "read",
+        "book"
+      ],
+      "tags": [
+        "railway",
+        "travel",
+        "ticketing"
+      ],
+      "i18n": {
+        "en": true,
+        "ru": true
+      }
+    },
+    {
+      "name": "mobile-apps",
+      "platform": "mobile",
+      "category": "mobile/apps",
+      "app": "system",
+      "description": {
+        "zh": "支付宝、高德地图、系统设置、相机/相册、日历/闹钟/短信/分享/剪贴板等系统能力的手机操控手册：入口、只读读法、系统 intent 优先、隐私与支付边界。适配 Android 14+ / dsh-go 1.8.x（示例）。",
+        "en": "Other Android apps and system capabilities: Alipay bills (read-only), Amap navigation, Settings, camera and gallery, and system intents for alarms, calls, SMS drafts, sharing and navigation.",
+        "ru": "Другие приложения Android и системные возможности: Alipay (только чтение), Amap, настройки, камера и галерея, системные intent для будильника, звонков, SMS-черновиков, обмена и навигации."
+      },
+      "actions": [
+        "read",
+        "intent",
+        "navigate"
+      ],
+      "tags": [
+        "alipay",
+        "amap",
+        "settings",
+        "system"
+      ],
+      "i18n": {
+        "en": true,
+        "ru": true
+      }
+    },
+    {
+      "name": "mobile-control",
+      "platform": "mobile",
+      "category": "mobile/control",
+      "app": "all",
+      "description": {
+        "zh": "手机精准操控总则与本机档案：读屏→定位→动作→验证→退出的完整闭环、run 多步计划模板、弹窗与异常恢复矩阵、敏感操作边界、系统 intent 快捷、以及扩展命令库的方法。适配 Android 14+ / dsh-go 1.8.x（示例）。",
+        "en": "Core operating loop for Android phone control: read the screen, locate an element, act, verify, recover; multi-step plans, popup and failure matrices, sensitive-action rules and system intents.",
+        "ru": "Базовый цикл управления Android: чтение экрана, поиск элемента, действие, проверка, восстановление; планы из нескольких шагов, матрицы попапов и сбоев, правила чувствительных действий и системные intent."
+      },
+      "actions": [
+        "read",
+        "tap",
+        "type",
+        "scroll",
+        "verify"
+      ],
+      "tags": [
+        "core",
+        "accessibility",
+        "recovery"
+      ],
+      "i18n": {
+        "en": true,
+        "ru": true
+      }
+    },
+    {
+      "name": "mobile-douyin",
+      "platform": "mobile",
+      "category": "mobile/douyin",
+      "app": "douyin",
+      "description": {
+        "zh": "抖音精准操控完整手册：首页/推荐流/搜索/视频页/评论区的页面地图，视频数据读法，点赞收藏流程，黑屏与键盘坑的恢复矩阵，以及评论、关注、发布、直播打赏等敏感边界。适配 Android 14+ / dsh-go 1.8.x（示例）。",
+        "en": "Douyin runbook: home and feed, search, video page and comments screen maps, video stats reading, like and save flows, black-screen recovery, and boundaries for comments, follows, posts and gifts.",
+        "ru": "Руководство по Douyin: карта ленты, поиска, страницы видео и комментариев, чтение статистики, лайки и сохранения, восстановление после чёрного экрана и границы для комментариев, подписок, публикаций и подарков."
+      },
+      "actions": [
+        "read",
+        "search",
+        "like",
+        "save"
+      ],
+      "tags": [
+        "douyin",
+        "video",
+        "social"
+      ],
+      "i18n": {
+        "en": true,
+        "ru": true
+      }
+    },
+    {
+      "name": "mobile-start",
+      "platform": "mobile",
+      "category": "mobile/start",
+      "app": "start",
+      "description": {
+        "zh": "从零开始的手机操控学习路径：0 基础 → 会读屏 → 会发消息 → 会读懂 → 会核对 → 会干活 → 懂安全。每关有目标、原理、四步做法和验收标准，通过验收再进下一关。",
+        "en": "A seven-level beginner path for phone control: read the screen, send a message safely, read data, confirm the target, run a task, learn the limits. Each level ends with a success test.",
+        "ru": "Семь уровней для новичка: читать экран, безопасно отправить сообщение, прочитать данные, подтвердить адресата, выполнить задачу и узнать границы. Каждый уровень заканчивается проверкой."
+      },
+      "actions": [
+        "learn",
+        "read",
+        "verify"
+      ],
+      "tags": [
+        "beginner",
+        "onboarding",
+        "android"
+      ],
+      "i18n": {
+        "en": true,
+        "ru": true
+      }
+    },
+    {
+      "name": "mobile-wechat",
+      "platform": "mobile",
+      "category": "mobile/wechat",
+      "app": "wechat",
+      "description": {
+        "zh": "微信精准操控完整手册：页面地图、身份核对（含标题乱码时的替代路径）、发文字/表情/图片、读未读与聊天记录、群聊与搜索、朋友圈与支付等敏感边界、失败恢复矩阵。适配 Android 14+ / dsh-go 1.8.x（示例）。",
+        "en": "Complete WeChat runbook: screen map, identity checks (including garbled chat titles), send text/emoji/photos, read unread and history, groups, search, read-only Moments, and failure recovery.",
+        "ru": "Полное руководство по WeChat: карта экранов, проверка собеседника (включая искажённые заголовки), отправка текста, стикеров и фото, чтение непрочитанного, группы, поиск, лента только для чтения и восстановление после сбоев."
+      },
+      "actions": [
+        "read",
+        "send",
+        "search",
+        "groups"
+      ],
+      "tags": [
+        "wechat",
+        "messaging",
+        "identity"
+      ],
+      "i18n": {
+        "en": true,
+        "ru": true
+      }
+    }
   ]
 }

@@ -1,9 +1,11 @@
-# 微信
+# 微信 / WeChat / WeChat
 
-页面地图、身份核对（标题乱码时改用聊天信息页）、发文字/表情/图片、读未读与聊天记录、群聊与搜索、朋友圈只读、支付等敏感边界。
+**中文**：页面地图、身份核对、发文字/表情/图片、读未读、群聊搜索、朋友圈只读、支付边界。
+**English**: Screen map, identity check, send text/emoji/photos, unread, groups, search, read-only Moments, payment boundaries.
+**Русский**: Карта экранов, проверка собеседника, отправка текста/стикеров/фото, непрочитанное, группы, поиск, лента только для чтения, границы оплаты.
 
-本目录下的技能包：
+本目录技能 / Skills in this folder / Навыки:
 
 - `mobile-wechat`
 
-安装：把本目录下的 `mobile-*` 复制到 `~/.dsh/skills/`，或使用仓库根目录的 `node tools/install.mjs install`。
+返回 / Back: [README](../../../README.md) · [docs/zh](../../../docs/zh/README.md) · [docs/en](../../../docs/en/README.md) · [docs/ru](../../../docs/ru/README.md)

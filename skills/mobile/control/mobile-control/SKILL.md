@@ -4,9 +4,26 @@ description: 手机精准操控总则与本机档案：读屏→定位→动作�
 whenToUse: 需要用 mcp__phone__* 在手机上操作任何 App（打开、点击、输入、滚动、读页面、多步流程）时先读本技能；微信/抖音/铁路12306/支付宝等再叠加各自的专用技能。
 source: 本项目原创整理（按应用真实界面结构编写）
 verified: 2026-12 在 Android 14+ 设备上实机核验关键页面
+description-en: Core operating loop for Android phone control: read the screen, locate an element, act, verify, recover; multi-step plans, popup and failure matrices, sensitive-action rules and system intents.
+description-ru: Базовый цикл управления Android: чтение экрана, поиск элемента, действие, проверка, восстановление; планы из нескольких шагов, матрицы попапов и сбоев, правила чувствительных действий и системные intent.
+whenToUse-en: Before any task that touches an Android app with the phone tools.
+whenToUse-ru: Перед любой задачей с приложением Android через инструменты телефона.
+platform: mobile
+app: all
+actions: [read, tap, type, scroll, verify]
+tags: [core, accessibility, recovery]
+
 ---
 
 # 手机精准操控（总则）
+
+
+## 适用范围
+
+- **对象**：任何需要操作 Android App 的任务（微信/抖音/12306/支付宝或任意 App）。
+- **环境**：`mcp__phone__*` 工具可用，无障碍已开启。
+- **前置**：先读一次屏幕，确认能拿到元素清单。
+- **成功**：每一步动作后屏幕状态与预期一致；出现异常时能回到已知页面。
 
 ## 0. 环境档案（通用模板）
 
@@ -100,7 +117,7 @@ verified: 2026-12 在 Android 14+ 设备上实机核验关键页面
 | 网络安全/证书/流量提示 | 交还用户 |
 | 应用内“正在加载/发送中”浮层 | 等 2 秒重读，别连点 |
 
-## 7. 异常恢复
+## 7. 失败恢复
 
 | 症状 | 处理 |
 |---|---|
@@ -111,7 +128,7 @@ verified: 2026-12 在 Android 14+ 设备上实机核验关键页面
 | 误触敏感按钮 | 立即停止，读屏确认副作用，交还用户，不自行撤销/补发/删除 |
 | 手机资源被别的对话占用 | 隔 20 秒重试一次；仍失败就等用户或停止 |
 
-## 8. 敏感操作矩阵（必须确认或 handoff）
+## 8. 安全边界（必须确认或 handoff）
 
 支付、转账、红包、收款码、扫码付款、输入密码/验证码、登录/实名核验、删除聊天/文件、拉黑/举报、发布公开内容（朋友圈/评论/发布视频）、给不确定的人发消息、位置共享、语音/视频通话、安装未知应用、改系统设置、授权无障碍/开发者选项。
 
@@ -137,7 +154,7 @@ verified: 2026-12 在 Android 14+ 设备上实机核验关键页面
 - 打开链接/深链：`open(url=...)`；确认落地页是目标内容再操作。
 - 对照信息：先在一个 App 读完（collect），记下关键字段，再切另一个 App，不凭记忆猜。
 
-## 11. 验证与汇报
+## 11. 验收标准与汇报
 
 - 成功证据三要素：**对象**（谁/哪一条）+ **动作**（发了/查到/改了）+ **证据**（页面文字、时间、状态、数量）。
 - 汇报格式：`✅ 做了什么：…；证据：…；没做什么：…`。
@@ -176,3 +193,8 @@ DSH_HOME=~/.dsh node ~/.dsh/skills/dsh-go-plugin/kit/bin/check.mjs ~/.dsh/dsh-go
 - 本机若装有 dsh-go「手机操控台」插件：打开「技能包」面板，可检查更新、立即更新、切换自动更新与更新源
 - 更新流程：读取清单 → 版本比较 → 下载 tar.gz → sha256 校验 → 覆盖 `~/.dsh/skills/mobile-*` → 技能目录自动重载
 - 更新源支持 `file://` 与 `https://`，可替换为镜像或私有发布源
+
+## 关联技能
+
+- 新手路径：`mobile-start`
+- 具体 App：`mobile-wechat`、`mobile-douyin`、`mobile-12306`、`mobile-apps`

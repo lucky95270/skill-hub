@@ -1,9 +1,11 @@
-# 抖音
+# 抖音 / Douyin / Douyin
 
-推荐流与搜索、视频页数据读法、评论区、点赞收藏、黑屏与键盘坑恢复、评论/关注/发布/打赏边界。
+**中文**：推荐流与搜索、视频数据、评论区、点赞收藏、黑屏恢复、发布与打赏边界。
+**English**: Feed and search, video stats, comments, likes and saves, black-screen recovery, posting and gift boundaries.
+**Русский**: Лента и поиск, данные видео, комментарии, лайки и сохранения, восстановление после чёрного экрана, границы публикаций и подарков.
 
-本目录下的技能包：
+本目录技能 / Skills in this folder / Навыки:
 
 - `mobile-douyin`
 
-安装：把本目录下的 `mobile-*` 复制到 `~/.dsh/skills/`，或使用仓库根目录的 `node tools/install.mjs install`。
+返回 / Back: [README](../../../README.md) · [docs/zh](../../../docs/zh/README.md) · [docs/en](../../../docs/en/README.md) · [docs/ru](../../../docs/ru/README.md)

@@ -4,11 +4,36 @@ description: 抖音精准操控完整手册：首页/推荐流/搜索/视频页/
 whenToUse: 用户要通过手机操控抖音（搜索视频、读视频信息与评论、点赞收藏、看个人页/消息）时使用；公开互动与付费操作按边界交还用户。
 source: 本项目原创整理（按应用真实界面结构编写）
 verified: 2026-12 在 Android 14+ 设备上实机核验关键页面
+description-en: Douyin runbook: home and feed, search, video page and comments screen maps, video stats reading, like and save flows, black-screen recovery, and boundaries for comments, follows, posts and gifts.
+description-ru: Руководство по Douyin: карта ленты, поиска, страницы видео и комментариев, чтение статистики, лайки и сохранения, восстановление после чёрного экрана и границы для комментариев, подписок, публикаций и подарков.
+whenToUse-en: Reading video data, searching videos, or liking and saving on Douyin.
+whenToUse-ru: Чтение данных видео, поиск роликов, лайки и сохранения в Douyin.
+platform: mobile
+app: douyin
+actions: [read, search, like, save]
+tags: [douyin, video, social]
+
 ---
 
 # 抖音精准操控
 
 包名 `com.ss.android.ugc.aweme`。默认落在「推荐」视频流。
+
+
+## 适用范围
+
+- **对象**：读推荐流/视频数据、搜索、点赞、收藏、看评论区（只读）。
+- **环境**：抖音已登录、可读屏；`com.ss.android.ugc.aweme`。
+- **前置**：确认落在「推荐」流且视频在播放。
+- **成功**：点赞/收藏后图标高亮，或数据数字与操作一致。
+
+## 核心流程（读一个视频）
+
+1. 打开抖音，确认在「推荐」流且视频在播放。
+2. 依次读：文案、作者名、点赞/评论/收藏/分享数。
+3. 需要搜索时进搜索页输入关键词；搜索页黑屏按两次返回恢复。
+4. 只读或轻互动（点赞/收藏），不做评论、关注、发布。
+5. 验证：点赞后红心高亮，收藏后图标变实。
 
 ## 1. 页面地图（实测）
 
@@ -50,7 +75,7 @@ verified: 2026-12 在 Android 14+ 设备上实机核验关键页面
 - **评论**：点「评论N，按钮」→ 评论区读前几条（内容+点赞数）；发表评论需 handoff。
 - **关注**：点作者旁「关注」→ 公开行为，先确认。
 
-## 6. 黑屏 / 键盘坑恢复
+## 6. 失败恢复（黑屏 / 键盘坑）
 
 | 症状 | 处理 |
 |---|---|
@@ -65,11 +90,11 @@ verified: 2026-12 在 Android 14+ 设备上实机核验关键页面
 - 底部「我」→ 头像/昵称/作品；可读取主页信息，不修改资料。
 - 底部「消息」→ 互动消息/私信；私信回复属于外发，先确认。
 
-## 8. 敏感边界（handoff / 先确认）
+## 8. 安全边界（handoff / 先确认）
 
 评论、关注、发布/拍摄、开直播、打赏/送礼、购买（团购/商城）、私信、编辑资料、分享到其他 App。
 
-## 9. 验证清单
+## 9. 验收标准
 
 - 搜索成功：结果列表出现相关视频条目。
 - 读信息：文案/作者/互动数齐全。
@@ -79,3 +104,8 @@ verified: 2026-12 在 Android 14+ 设备上实机核验关键页面
 ## 10. 扩展建议
 
 常用搜索/读取指令写进操控台 `recipes.json` 的 douyin 分区；新页面文字写回本技能。
+
+## 关联技能
+
+- 总则：`mobile-control` ｜ 新手：`mobile-start`
+- 下一步：`mobile-douyin-publish`（规划中）

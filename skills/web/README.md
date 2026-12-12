@@ -1,5 +1,9 @@
-# 网页（Web）
+# 网页 / Web / Web — planned
 
-规划中：浏览器与站点操作技能放在这里，按 `skills/web/<site>/<web>-<site>-<action>/` 组织。
+**English**: This platform is planned. Skills will live in `skills/web/<app>/<web>-<app>-<action>/`. Planned first: browser automation, site logins and forms, desktop apps, terminal and file workflows, cross-device tasks.
 
-首批计划：通用网页浏览与表单填写、登录态与验证码边界、常用站点（购物、查票、公众号后台）操作。详见 [docs/roadmap.md](../../docs/roadmap.md)。
+**中文**：网页平台为规划中。技能将放在 `skills/web/<应用>/<web>-<应用>-<操作>/`。首批计划：浏览器自动化、站点登录与表单、桌面软件、终端与文件工作流、跨设备任务。
+
+**Русский**: Платформа Web в планах. Навыки будут в `skills/web/<приложение>/<web>-<приложение>-<действие>/`, начиная с автоматизации браузера, входов на сайты, десктопных приложений, терминала и файлов.
+
+Roadmap / 路线图 / Дорожная карта: [docs/en](../../docs/en/README.md#roadmap) · [docs/zh](../../docs/zh/README.md#路线图) · [docs/ru](../../docs/ru/README.md#дорожная-карта)

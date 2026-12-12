@@ -1,9 +1,11 @@
-# 手机操控总则
+# 手机操控总则 / Phone control core / Ядро управления телефоном
 
-读屏、定位、多步计划、验证与失败恢复，是其他所有技能的基础。覆盖通用操作纪律、弹窗矩阵、异常恢复、系统 intent 与扩展方法。
+**中文**：读屏、定位、多步计划、验证与失败恢复，是所有手机技能的基础。
+**English**: Read, locate, act, verify and recover — the base for every phone skill.
+**Русский**: Чтение, поиск, действие, проверка и восстановление — база для всех навыков телефона.
 
-本目录下的技能包：
+本目录技能 / Skills in this folder / Навыки:
 
 - `mobile-control`
 
-安装：把本目录下的 `mobile-*` 复制到 `~/.dsh/skills/`，或使用仓库根目录的 `node tools/install.mjs install`。
+返回 / Back: [README](../../../README.md) · [docs/zh](../../../docs/zh/README.md) · [docs/en](../../../docs/en/README.md) · [docs/ru](../../../docs/ru/README.md)

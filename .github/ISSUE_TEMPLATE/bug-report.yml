@@ -1,0 +1,39 @@
+name: Bug report
+description: A skill did not work as documented, or a tool failed
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before filing: run `node tools/validate.mjs` and check the latest release feed.
+  - type: input
+    id: skill
+    attributes:
+      label: Skill name and version
+      placeholder: "mobile-wechat @ 2.0.0"
+  - type: textarea
+    id: expected
+    attributes:
+      label: What the skill says should happen
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What actually happened
+      description: Include the visible element names or the error text. Do not paste personal chats or account data.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: App version / Android version / host app version
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I removed personal data (chats, contacts, locations, tokens) from this report
+          required: true
+        - label: I am on the latest release feed
