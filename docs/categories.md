@@ -4,6 +4,8 @@
 
 ```text
 skills/phone/
+├── start/          # 从零开始（新手学习路径）
+│   └── mobile-start/
 ├── control/        # 通用操控总则（所有 App 共用）
 │   └── mobile-control/
 ├── wechat/         # 微信
@@ -21,7 +23,7 @@ skills/phone/
 | 层级 | 规则 | 示例 |
 |---|---|---|
 | 一级 | 设备类型，目前只有 `phone` | `phone` |
-| 二级 | 应用或能力域 | `wechat`、`douyin`、`rail12306`、`apps`、`control` |
+| 二级 | 应用或能力域 | `start`、`wechat`、`douyin`、`rail12306`、`apps`、`control` |
 | 三级 | 具体技能包，目录名 = frontmatter `name` | `mobile-wechat` |
 
 - 同一 App 有多个技能包时，放在该 App 目录下并列，例如 `skills/phone/wechat/mobile-wechat-send/`、`skills/phone/wechat/mobile-wechat-read/`。

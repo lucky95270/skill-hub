@@ -31,6 +31,8 @@ dsh-go 可以把「打开 App、读屏、点击、输入、滚动、验证」这
 ```text
 skills/
 └── phone/                          # 手机
+    ├── start/                      # 从零开始（新手路径）
+    │   └── mobile-start/
     ├── control/                    # 总则（读屏/定位/验证/安全）
     │   └── mobile-control/
     ├── wechat/                     # 微信
@@ -71,6 +73,10 @@ node tools/install.mjs list         # 看本地已装技能
 
 把 `skills/phone/**/mobile-*` 目录复制到 `~/.dsh/skills/` 下即可。dsh-go 会扫描 `~/.dsh/skills/*/SKILL.md`，新增或改名后技能目录会自动刷新。
 
+### 第一次用？从零开始
+
+安装后对 AI 说「**从零开始**」或「我在第 1 关」，它会按 `mobile-start` 的验收标准带你一步步做，做完一关再进下一关。
+
 ### 让 AI 真正用起来
 
 安装后，直接对 AI 说：
@@ -86,6 +92,7 @@ AI 会加载 `mobile-control` 总则并叠加对应 App 技能。涉及支付、
 
 | 分类 | 技能名 | 覆盖能力 |
 |---|---|---|
+| 手机 · 新手 | `mobile-start` | 7 关学习路径：准备→读屏→发消息→读懂→核对→干活→安全，逐关验收 |
 | 手机 · 总则 | `mobile-control` | 读屏/定位/多步计划/`run` 模板/弹窗矩阵/异常恢复/敏感边界/系统 intent |
 | 手机 · 微信 | `mobile-wechat` | 页面地图、身份核对、发文字/表情/图片、读未读、群聊、搜索、朋友圈只读 |
 | 手机 · 抖音 | `mobile-douyin` | 推荐流/搜索/视频页/评论区、点赞收藏、黑屏与键盘坑恢复 |

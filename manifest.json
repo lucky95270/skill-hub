@@ -1,6 +1,6 @@
 {
-  "version": "1.1.2",
-  "updatedAt": "2026-12-12T06:34:27.720Z",
+  "version": "1.2.0",
+  "updatedAt": "2026-12-12T06:42:56.922Z",
   "skills": [
     {
       "name": "mobile-12306",
@@ -21,6 +21,11 @@
       "name": "mobile-douyin",
       "category": "phone/douyin",
       "path": "skills/phone/douyin/mobile-douyin"
+    },
+    {
+      "name": "mobile-start",
+      "category": "phone/start",
+      "path": "skills/phone/start/mobile-start"
     },
     {
       "name": "mobile-wechat",

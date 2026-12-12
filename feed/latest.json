@@ -1,15 +1,16 @@
 {
   "name": "dsh-go-phone-skills",
-  "version": "1.1.2",
-  "notes": "技能包更新说明改为公开仓库流程；默认更新源改用 GitHub Release",
-  "updatedAt": "2026-12-12T06:34:27.720Z",
-  "url": "https://raw.githubusercontent.com/lucky95270/dsh-go-phone-skills/main/feed/phone-skills-1.1.2.tar.gz",
-  "sha256": "4b17b776a67511523feb64f27f5d40e197c70d4ffced9a6b324949ebc2d4e7c5",
+  "version": "1.2.0",
+  "notes": "新增 mobile-start 从零开始学习路径（7 关逐级验收）",
+  "updatedAt": "2026-12-12T06:42:56.922Z",
+  "url": "https://raw.githubusercontent.com/lucky95270/dsh-go-phone-skills/main/feed/phone-skills-1.2.0.tar.gz",
+  "sha256": "1ef24cb4c7a709b8f04c304dccdc89368fb2b4bb1cab372b3791f1edf6ee1cbc",
   "skills": [
     "mobile-12306",
     "mobile-apps",
     "mobile-control",
     "mobile-douyin",
+    "mobile-start",
     "mobile-wechat"
   ]
 }
