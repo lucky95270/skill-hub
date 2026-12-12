@@ -171,7 +171,7 @@ DSH_HOME=~/.dsh node ~/.dsh/skills/dsh-go-plugin/kit/bin/check.mjs ~/.dsh/dsh-go
 
 本仓库（dsh-go 手机操控技能包）发布在 GitHub，支持检查更新与自动下载：
 
-- 发布源：`https://github.com/lucky95270/app-skills/releases/latest/download/latest.json`
+- 发布源：`https://github.com/lucky95270/skill-hub/releases/latest/download/latest.json`
 - 命令行（仓库内）：`node tools/install.mjs check` / `node tools/install.mjs update`
 - 本机若装有 dsh-go「手机操控台」插件：打开「技能包」面板，可检查更新、立即更新、切换自动更新与更新源
 - 更新流程：读取清单 → 版本比较 → 下载 tar.gz → sha256 校验 → 覆盖 `~/.dsh/skills/mobile-*` → 技能目录自动重载

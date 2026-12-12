@@ -1,10 +1,10 @@
 {
-  "name": "app-skills",
-  "version": "1.3.0",
-  "notes": "项目更名 app-skills；按平台分层（mobile/desktop）；新增路线图与溯源信息",
-  "updatedAt": "2026-12-12T06:49:25.462Z",
-  "url": "https://github.com/lucky95270/app-skills/releases/latest/download/app-skills-1.3.0.tar.gz",
-  "sha256": "f2f76f3a5c069d92ad76985b65e87ace5ca476c1d82a2bf269175306b0da9c42",
+  "name": "skill-hub",
+  "version": "1.3.1",
+  "notes": "项目更名 skill-hub：技能中枢，覆盖手机/网页/电脑",
+  "updatedAt": "2026-12-12T06:53:15.712Z",
+  "url": "https://github.com/lucky95270/skill-hub/releases/latest/download/skill-hub-1.3.1.tar.gz",
+  "sha256": "7cadcc9be0ac91edf58a1f876a27cd4475b4167114b9f598eb4de3af69ddddd9",
   "skills": [
     "mobile-12306",
     "mobile-apps",

@@ -6,11 +6,11 @@
 
 ```json
 {
-  "name": "app-skills",
+  "name": "skill-hub",
   "version": "1.3.0",
   "notes": "更新说明",
   "updatedAt": "2026-12-12T00:00:00.000Z",
-  "url": "https://github.com/lucky95270/app-skills/releases/latest/download/app-skills-1.3.0.tar.gz",
+  "url": "https://github.com/lucky95270/skill-hub/releases/latest/download/skill-hub-1.3.0.tar.gz",
   "sha256": "…",
   "skills": ["mobile-start", "mobile-control", "mobile-wechat", "..."]
 }
@@ -18,7 +18,7 @@
 
 Release 资产里同时附带 `latest.json`，所以更新源直接指向 Release：
 
-`https://github.com/lucky95270/app-skills/releases/latest/download/latest.json`
+`https://github.com/lucky95270/skill-hub/releases/latest/download/latest.json`
 
 （不要用 Raw 链接作默认更新源：Raw 有 CDN 缓存，新版本可能延迟生效。）
 

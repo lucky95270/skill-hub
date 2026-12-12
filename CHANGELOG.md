@@ -1,12 +1,18 @@
 # 更新日志
 
+## 1.3.1
+
+- 项目更名 **skill-hub**（技能中枢）：不再限定手机端，手机 / 网页 / 电脑统一归档
+- 新增 `skills/web/` 平台预留与路线图条目
+- 仓库存档为 `lucky95270/skill-hub`
+
 ## 1.3.0
 
-- 项目更名为 **app-skills**（跨平台技能库），仓库地址 `lucky95270/app-skills`
+- 项目更名为 **skill-hub**（跨平台技能库），仓库地址 `lucky95270/skill-hub`
 - 目录改为按平台分层：`skills/mobile/...`，新增 `skills/desktop/` 预留桌面端
 - 新增 [docs/roadmap.md](docs/roadmap.md)：12306 购票/抢票、微信自动回复、电脑端技能等规划
 - 技能 frontmatter 增加 `source` / `verified` 数据溯源信息
-- 发布器更名为 `tools/publish-skills.mjs`，发行包更名 `app-skills-<version>.tar.gz`
+- 发布器更名为 `tools/publish-skills.mjs`，发行包更名 `skill-hub-<version>.tar.gz`
 
 ## 1.2.0
 

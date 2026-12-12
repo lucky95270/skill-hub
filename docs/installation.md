@@ -9,8 +9,8 @@
 ## 方式一：一键安装（推荐）
 
 ```sh
-git clone https://github.com/lucky95270/app-skills.git
-cd app-skills
+git clone https://github.com/lucky95270/skill-hub.git
+cd skill-hub
 node tools/install.mjs install
 ```
 

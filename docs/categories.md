@@ -17,6 +17,7 @@ skills/
 │   │   └── mobile-12306/
 │   └── apps/
 │       └── mobile-apps/
+├── web/                           # 平台：网页（规划中）
 └── desktop/                       # 平台：电脑（规划中）
 ```
 
@@ -24,7 +25,7 @@ skills/
 
 | 层级 | 规则 | 示例 |
 |---|---|---|
-| 一级（平台） | `mobile`、`desktop` | `skills/mobile` |
+| 一级（平台） | `mobile`、`web`、`desktop` | `skills/mobile` |
 | 二级（应用/能力域） | 应用名或能力域 | `wechat`、`rail12306`、`start`、`apps` |
 | 三级（操作技能） | 目录名 = frontmatter `name` | `mobile-wechat`、`mobile-12306-book` |
 
