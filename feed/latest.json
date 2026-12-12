@@ -1,10 +1,10 @@
 {
   "name": "dsh-go-phone-skills",
-  "version": "1.1.1",
-  "notes": "自动更新链路验证：GitHub 发布源 + 安装器/插件自动下载",
-  "updatedAt": "2026-12-12T06:28:47.707Z",
-  "url": "https://raw.githubusercontent.com/lucky95270/dsh-go-phone-skills/main/feed/phone-skills-1.1.1.tar.gz",
-  "sha256": "8a8ea58c111d5816b51101426e0f72cdc4a9001cf57736cd6a7bab6965f404bc",
+  "version": "1.1.2",
+  "notes": "技能包更新说明改为公开仓库流程；默认更新源改用 GitHub Release",
+  "updatedAt": "2026-12-12T06:34:27.720Z",
+  "url": "https://raw.githubusercontent.com/lucky95270/dsh-go-phone-skills/main/feed/phone-skills-1.1.2.tar.gz",
+  "sha256": "4b17b776a67511523feb64f27f5d40e197c70d4ffced9a6b324949ebc2d4e7c5",
   "skills": [
     "mobile-12306",
     "mobile-apps",

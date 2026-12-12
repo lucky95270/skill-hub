@@ -165,12 +165,12 @@ DSH_HOME=~/.dsh node ~/.dsh/skills/dsh-go-plugin/kit/bin/check.mjs ~/.dsh/dsh-go
 5. 用 `open` 打开任何 App 都可能弹「启动应用」确认，点「本次允许」。
 6. **DSH Go 自己的界面不可操作**（工具会拒绝），只能读屏。
 
-## 14. 技能包自动更新（本机）
+## 14. 技能包自动更新
 
-技能包本体在 `~/.dsh/mobile-skillpack/`（`update.mjs` 更新器 + `feed/latest.json` 发布源 + `installed.json` 已装版本）。当前安装的 mobile-* 技能就来自这个包。
+本仓库（dsh-go 手机操控技能包）发布在 GitHub，支持检查更新与自动下载：
 
-- 手动：`node ~/.dsh/mobile-skillpack/update.mjs status|check|update|install|source <url>|autocheck on|off`
-- 发布新版：`node ~/.dsh/mobile-skillpack/update.mjs snapshot --version 1.1.0 --notes "说明"`（会把当前 mobile-* 技能打包进 feed 并更新 latest.json）
-- 自动更新：引擎启动 20 秒后检查一次；运行期间每 15 分钟判断是否到期（默认 6 小时）。发现新版会下载 tar.gz → 校验 sha256 → 覆盖 `~/.dsh/skills/mobile-*` → 技能目录自动重载。
-- App 面板：dsh-go 插件「手机操控台」里的「技能包」面板，可检查/立即更新/重装本地版/切换自动开关/修改更新源。
-- 更新源支持 `file://` 与 `https://`（manifest.json 格式：`{version,url,sha256}`）；换成远程地址即可跨设备自动下载。
+- 发布源：`https://github.com/lucky95270/dsh-go-phone-skills/releases/latest/download/latest.json`
+- 命令行（仓库内）：`node tools/install.mjs check` / `node tools/install.mjs update`
+- 本机若装有 dsh-go「手机操控台」插件：打开「技能包」面板，可检查更新、立即更新、切换自动更新与更新源
+- 更新流程：读取清单 → 版本比较 → 下载 tar.gz → sha256 校验 → 覆盖 `~/.dsh/skills/mobile-*` → 技能目录自动重载
+- 更新源支持 `file://` 与 `https://`，可替换为镜像或私有发布源
