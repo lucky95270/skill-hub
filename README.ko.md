@@ -44,17 +44,17 @@
 | 🇯🇵 일본어 | [README.ja.md](README.ja.md) | — |
 | 🇰🇷 한국어 | [README.ko.md](README.ko.md) | — |
 
-다른 언어가 필요하신가요? 스킬에 `README.<lang>.md` 와 `i18n/<lang>.md` 를 추가해 주세요.
+다른 언어가 필요하신가요? 스킬에 `README.<lang>.md`와 `i18n/<lang>.md`를 추가해 주세요.
 
-## Skill Hub 를 쓰는 이유
+## Skill Hub를 쓰는 이유
 
-AI 는 똑똑하지만 실제 앱 앞에서는 실패해요. **버튼이 어디에 있고, 이름이 무엇이며, "완료"가 어떤 모습인지** 몰라서요.
+AI는 똑똑하지만 실제 앱 앞에서는 실패해요. **버튼이 어디에 있고, 이름이 무엇이며, "완료"가 어떤 모습인지** 몰라서요.
 
-Skill Hub 는 그 문제를 한 문장으로 해결해요:
+Skill Hub는 그 문제를 한 문장으로 해결해요:
 
-> **작업 하나를 AI 가 따라갈 수 있는 스킬로 써 두면, 사용자는 한 문장만 말하면 돼요.**
+> **작업 하나를 AI가 따라갈 수 있는 스킬로 써 두면, 사용자는 한 문장만 말하면 돼요.**
 
-- **목표 우선**: `mobile-goal` 이 한 문장을 라우팅된 계획으로 바꾸고, 실행하고, 검증해요.
+- **목표 우선**: `mobile-goal`이 한 문장을 라우팅된 계획으로 바꾸고, 실행하고, 검증해요.
 - **Ground Truth**: 모든 스킬에는 화면 맵, 요소 이름, 단계, 눈으로 확인하는 성공 기준이 들어 있어요.
 - **기본이 안전**: 돈, 신원, 공개 게시물, 모호한 대상은 동작 전에 멈춰요.
 - **열 개 언어**: 사용자가 이해하는 언어가 최소 하나는 있어요.
@@ -92,7 +92,7 @@ Skill Hub 는 그 문제를 한 문장으로 해결해요:
 | "내일 [A]에서 [B] 가는 열차를 좌석 있는 상위 5개로 찾아 줘." | 12306 열기 → 역/날짜 → 시각, 좌석, 요금 읽기 |
 | "오늘 중요한 알림이 뭐야?" | 알림 창 열기 → 앱별로 묶기 → 중요한 것만 나열 |
 | "내일 9시에 보고서 제출 알려 줘." | 인텐트로 캘린더 알림 만들기 → 확인 → 보고 |
-| "다운로드에 있는 최신 PDF 를 파일 전송으로 보내 줘." | 파일 → 시간순 최신 → 공유 → 확인 |
+| "다운로드에 있는 최신 PDF를 파일 전송으로 보내 줘." | 파일 → 시간순 최신 → 공유 → 확인 |
 
 ## 작동 방식
 
@@ -115,7 +115,7 @@ Skill Hub 는 그 문제를 한 문장으로 해결해요:
 └─────────────┘
 ```
 
-컴퓨터 비전도, root 도, 화면 녹화도 쓰지 않아요. 스킬은 UI 를 텍스트로 설명해요. 화면 읽기 프로그램이 보는 것과 똑같아요.
+컴퓨터 비전도, root도, 화면 녹화도 쓰지 않아요. 스킬은 UI를 텍스트로 설명해요. 화면 읽기 프로그램이 보는 것과 똑같아요.
 
 ## 빠른 시작
 
@@ -123,7 +123,7 @@ Skill Hub 는 그 문제를 한 문장으로 해결해요:
 git clone https://github.com/lucky95270/skill-hub.git
 cd skill-hub
 
-node tools/install.mjs install     # ~/.dsh/skills 에 설치
+node tools/install.mjs install     # ~/.dsh/skills에 설치
 node tools/install.mjs check       # 새 릴리스가 있나요?
 node tools/install.mjs update      # 내려받기 → sha256 → 교체
 node tools/install.mjs list
@@ -155,7 +155,7 @@ cp -r skills/mobile/wechat/mobile-wechat ~/.dsh/skills/
 }
 ```
 
-> raw 파일이 아니라 릴리스 asset 을 쓰세요. raw.githubusercontent.com 은 CDN 에 캐시돼요.
+> raw 파일이 아니라 릴리스 asset을 쓰세요. raw.githubusercontent.com은 CDN에 캐시돼요.
 
 ## 안전
 
@@ -196,12 +196,12 @@ skill-hub/
 
 ## 기여하기
 
-1. [작성 가이드](docs/en/README.md#authoring-a-skill) 를 읽어 주세요.
-2. `skills/<platform>/<app>/<platform>-<app>-<action>/SKILL.md` 를 만드세요.
-3. `i18n/en.md` 와 `i18n/ru.md`(선택으로 `vi.md`)를 추가하세요.
-4. `node tools/validate.mjs` 가 통과해야 해요.
+1. [작성 가이드](docs/en/README.md#authoring-a-skill)를 읽어 주세요.
+2. `skills/<platform>/<app>/<platform>-<app>-<action>/SKILL.md`를 만드세요.
+3. `i18n/en.md`와 `i18n/ru.md`(선택으로 `vi.md`)를 추가하세요.
+4. `node tools/validate.mjs`가 통과해야 해요.
 5. 앱 버전, 기기, 확인한 것과 확인하지 않은 것을 적어 PR 을 열어 주세요.
 
 ## 라이선스
 
-MIT © 2026 lucky95270 — [LICENSE](LICENSE) 를 참고하세요.
+MIT © 2026 lucky95270 — [LICENSE](LICENSE)를 참고하세요.
