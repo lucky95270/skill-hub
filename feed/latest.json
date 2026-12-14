@@ -1,10 +1,10 @@
 {
   "name": "skill-hub",
-  "version": "2.2.0",
-  "notes": "新增 mobile-delivery（一句话点外卖：平台发现/同品比价/评分与差评筛查/停在支付前）、mobile-checkin（打卡：App 发现/前置检查/记录核验）、mobile-alarm（闹钟：时间换算/intent 优先/列表核验）；新增十语一键部署 deploy/<lang>.md 与点赞检查 tools/star-check.mjs；发版强制变更说明；README 同步 15 技能与部署入口",
-  "updatedAt": "2026-12-12T07:53:20.059Z",
-  "url": "https://github.com/lucky95270/skill-hub/releases/latest/download/skill-hub-2.2.0.tar.gz",
-  "sha256": "296a727c583b9f1efb95cd50eb66db08ff1c9134aa3fa955ef12c93c794c38ce",
+  "version": "2.2.1",
+  "notes": "文档与校验维护：多语 README 迁入 readme/ 子目录、根目录仅保留默认中文 README，十种语言入口改用本地国旗图标；校验器同步新的 README 布局。技能内容无变化，仍为 15 个 mobile 技能。",
+  "updatedAt": "2026-12-14T03:40:06.014Z",
+  "url": "https://github.com/lucky95270/skill-hub/releases/latest/download/skill-hub-2.2.1.tar.gz",
+  "sha256": "4a132b77a7537ddea49f0d8aca5a1a44af51a74509d80f325c150abdbbe06a72",
   "languages": [
     "zh",
     "en",

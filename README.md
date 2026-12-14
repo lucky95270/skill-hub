@@ -23,7 +23,7 @@
 [![Skills](https://img.shields.io/badge/技能-15-3D6FD6.svg)](#技能目录)
 [![Languages](https://img.shields.io/badge/语言-10-orange.svg)](#十种语言)
 [![Platforms](https://img.shields.io/badge/平台-Android%20·%20Web%20·%20Desktop-6f42c1.svg)](#平台矩阵)
-[![Release](https://img.shields.io/badge/版本-v2.2.0-blue.svg)](https://github.com/lucky95270/skill-hub/releases)
+[![Release](https://img.shields.io/badge/版本-v2.2.1-blue.svg)](https://github.com/lucky95270/skill-hub/releases)
 [![Validate](https://github.com/lucky95270/skill-hub/actions/workflows/validate.yml/badge.svg)](https://github.com/lucky95270/skill-hub/actions/workflows/validate.yml)
 
 </div>
